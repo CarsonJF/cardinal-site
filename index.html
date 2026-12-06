@@ -1,0 +1,2564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cardinal Systems — Personal AI Ecosystem by CarsonJF</title>
+<meta name="description" content="Cardinal Systems: Yui ambient companion across every device, Pixie Harness GPU desktop client, Fluctlight 3D neural memory, configurable security tiers, Home Assistant reflexes, and Executor tool integrations. Built by CarsonJF." />
+<meta name="theme-color" content="#040712" />
+<link rel="canonical" href="https://carsonjf.io/cardinal" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0zMiAtMjggNTc2IDY2NCI+PHJlY3QgeD0iLTMyIiB5PSItMjgiIHdpZHRoPSI1NzYiIGhlaWdodD0iNjY0IiBmaWxsPSIjMDQwNzEyIi8+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTIzOC45IDU2LjFDMjM5LjIgNTkuMyAyMzkuOCA2Ni44IDI0MC4zIDcyLjdDMjQxLjcgOTEuNiAyNDQuMSAxMDEuNyAyNDguNCAxMDcuMUMyNTAuMyAxMDkuNCAyNTIuOSAxMTEuNyAyNTQuMiAxMTIuMkMyNTguNSAxMTMuOCAyNjQuNiAxMDcuMSAyNjcuOSA5Ny4yQzI3MC40IDg5LjQgMjcxLjUgODEuMyAyNzIuNyA2NC41QzI3My4zIDU0LjYgMjczLjggNTAuNiAyNzQgNTIuOEMyNzQuMiA1NC44IDI3NC43IDYzLjMgMjc1LjIgNzEuN0MyNzYuMiA5MS41IDI3Ny4zIDEwMS40IDI3OS42IDExMi45QzI4NCAxMzQuOSAyODkuMiAxNDYuOSAyOTQuNyAxNDguMkMyOTcuNSAxNDguOCAzMDIuMSAxNDYuNyAzMDYuNyAxNDIuNEMzMTYuOSAxMzMuMSAzMjMuNSAxMTUuMyAzMzEuMiA3Ni4xQzMzMi45IDY3LjMgMzM0LjQgNjAuNSAzMzQuNiA2MC45QzMzNC44IDYxLjMgMzM0LjcgNzUuNSAzMzQuNCA5Mi42QzMzNCAxMTQuNiAzMzQuMiAxMjYuOSAzMzUgMTM1QzMzNy45IDE2Mi44IDM0NS4xIDE4Mi44IDM1NS4xIDE5MC40QzM1OC44IDE5My4yIDM1OS43IDE5My40IDM2My4yIDE5Mi41QzM2OSAxOTEuMSAzNzMuMiAxODcuMiAzNzkuNSAxNzcuMkMzODcuOCAxNjQgMzk3LjcgMTQwLjQgNDA0LjIgMTE4LjJDNDA1LjUgMTEzLjkgNDA2LjggMTEwLjIgNDA3IDExMEM0MDcuNyAxMDkuMyA0MDIuOCAxNDUuNiAzOTkuOCAxNjQuM0MzOTUuOSAxODcuNiAzODkuOSAyMDkuMiAzODUuMSAyMTdDMzgzLjggMjE5LjEgMzg0LjYgMjE5LjkgMzkwLjkgMjIyLjRDNDA4IDIyOS4xIDQxNi4yIDIzMi45IDQxNS43IDIzMy45QzQxNC42IDIzNiA0MDguOCAyNDIgNDA0LjIgMjQ1LjlDNDAxLjIgMjQ4LjQgMzk3LjUgMjUxLjQgMzk1LjkgMjUyLjZDMzk0LjMgMjUzLjcgMzkzLjEgMjU1IDM5My4zIDI1NS40QzM5My41IDI1NS44IDM5OS4xIDI1Ny40IDQwNS45IDI1OC45QzQxNi44IDI2MS40IDQxOC4yIDI2MS45IDQxOCAyNjMuNEM0MTcuOCAyNjUuMSA0MDcuNCAyNzUgMzk4LjkgMjgxLjRDMzkxLjQgMjg3LjIgMzg5LjQgMjg5LjIgMzkwLjUgMjkwLjFDMzkwLjggMjkwLjQgMzk4LjcgMjkxLjcgNDA4IDI5Mi45QzQxNy40IDI5NC4xIDQyNi4zIDI5NS40IDQyNy44IDI5NS44TDQzMC42IDI5Ni40TDQyOS40IDI5OEM0MjcuOSAzMDAgNDE3LjQgMzEwLjcgNDExLjUgMzE2LjJDNDAzLjUgMzIzLjcgMzkyLjQgMzMzIDM4Ni42IDMzN0wzODMuNSAzMzkuMkwzODkuMSAzNDAuMUM0MDAuNyAzNDEuOSA0MDUuNiAzNDIuOSA0MTAuNyAzNDQuMkM0MTMuNCAzNDQuOSA0MTUuOCAzNDUuNiA0MTYgMzQ1LjdDNDE2LjIgMzQ1LjkgNDE1LjYgMzQ3LjUgNDE0LjcgMzQ5LjNDNDEyLjUgMzUzLjMgNDAyLjkgMzY1LjQgMzk2IDM3Mi45QzM4NS44IDM4My45IDM2OS41IDM5Ny45IDM2MS45IDQwMi4yQzM2MC44IDQwMi44IDM1OC44IDQwNCAzNTcuMyA0MDQuOUMzNTQuOSA0MDYuNCAzNTUgNDA2LjUgMzU5LjcgNDA3LjZDMzc0LjEgNDEwLjggMzg5IDQxNS41IDM5NC40IDQxOC41QzM5Ni4yIDQxOS42IDM5Ni4zIDQxOS44IDM5NS4zIDQyMS4zQzM5MSA0MjguMyAzNzkuMiA0NDAuMSAzNjUuOCA0NTAuOUMzNTEuMiA0NjIuNSAzMzQuNCA0NzIuNyAzMjUuMSA0NzUuNUMzMjIuMiA0NzYuMyAzMTkuOSA0NzcuMyAzMTkuOSA0NzcuNUMzMTkuOSA0NzcuOCAzMjAuNSA0NzguMiAzMjEuMSA0NzguNUMzMjQuNiA0NzkuOCAzMzIuOSA0ODUuOSAzMzUuNSA0ODkuMkMzMzguOCA0OTMuMyAzMzguOCA0OTQuNiAzMzUuMiA0OTkuOUMzMzAuNyA1MDYuNiAzMjAuMiA1MTcgMzExIDUyMy45QzI5OC44IDUzMyAyOTUuNiA1MzQuNyAyODQuNyA1MzcuNUMyNzcuNiA1MzkuMyAyNzEuMiA1NDEuNSAyNjguMiA1NDMuMUMyNjMuNiA1NDUuNiAyNTkuMiA1NTAuMiAyNTcuMSA1NTQuN0MyNTYgNTU3LjIgMjU1LjggNTU3LjIgMjU0LjkgNTU1LjJDMjUyLjkgNTUwLjMgMjQ4LjEgNTQ1LjQgMjQzLjQgNTQzLjFDMjQwLjMgNTQxLjUgMjM0IDUzOS4zIDIyNy4xIDUzNy42QzIxNS45IDUzNC44IDIxMy4xIDUzMy4zIDIwMSA1MjQuMkMxOTEuNSA1MTcuMSAxODEgNTA2LjcgMTc2LjYgNTAwQzE3MyA0OTQuNiAxNzMgNDkzLjMgMTc2LjMgNDg5LjJDMTc4LjkgNDg1LjkgMTg3LjIgNDc5LjggMTkwLjcgNDc4LjVDMTkxLjQgNDc4LjIgMTkxLjkgNDc3LjggMTkxLjkgNDc3LjVDMTkxLjkgNDc3LjMgMTg5LjQgNDc2LjMgMTg2LjQgNDc1LjRDMTc4LjUgNDcyLjkgMTY0LjEgNDY0LjUgMTUxLjkgNDU1LjNDMTM1LjcgNDQzLjEgMTIxLjMgNDI5LjIgMTE2LjUgNDIxLjNDMTE1LjYgNDE5LjggMTE1LjYgNDE5LjYgMTE3LjQgNDE4LjVDMTIyLjkgNDE1LjQgMTM3LjQgNDEwLjkgMTUyLjMgNDA3LjVDMTU1LjEgNDA2LjkgMTU3LjMgNDA2LjIgMTU3LjMgNDA2LjFDMTU3LjMgNDA2IDE1NC45IDQwNC41IDE1MS45IDQwMi43QzE0Mi4zIDM5NyAxMjUuMSAzODIuNSAxMTMuOCAzNzAuNUMxMDguNCAzNjQuOCA5Ny42IDM1MSA5Ni4zIDM0OC4zTDk1LjMgMzQ2LjFMOTguMyAzNDUuMUMxMDEuNiAzNDQuMSAxMTIuMSAzNDEuNyAxMjIuNyAzNDAuMUwxMjguMyAzMzkuMkwxMjUuMiAzMzdDMTE5LjQgMzMzIDEwOC4zIDMyMy43IDEwMC4zIDMxNi4yQzk0LjQgMzEwLjcgODMuOSAzMDAgODIuNCAyOThMODEuMiAyOTYuNEw4NC43IDI5NS42Qzg4LjMgMjk0LjkgOTkuNiAyOTMuMyAxMTUuMyAyOTEuM0MxMTguNiAyOTAuOSAxMjEuNSAyOTAuNCAxMjEuNiAyOTAuMkMxMjIuNyAyODkuMSAxMjAuNyAyODcuMiAxMTIuNiAyODEuMUMxMDQuMiAyNzQuOCA5NC4zIDI2NS4yIDkzLjcgMjYzQzkzLjUgMjYyLjEgOTUuMyAyNjEuNCAxMDIuOSAyNTkuNkMxMTYuNyAyNTYuNSAxMTguNCAyNTYgMTE4LjUgMjU1LjFDMTE4LjYgMjU0LjYgMTE3LjMgMjUzLjMgMTE1LjYgMjUyLjFDMTA4LjYgMjQ3LjMgOTUuNyAyMzUuMSA5NS43IDIzMy40Qzk1LjcgMjMyLjkgMTAxLjQgMjMwLjIgMTE1LjcgMjI0LjZDMTI1LjEgMjIwLjkgMTI3LjYgMjE5LjUgMTI3LjYgMjE4LjVDMTI3LjYgMjE4LjIgMTI2LjkgMjE2LjkgMTI2LjEgMjE1LjZDMTIxLjcgMjA4LjEgMTE2IDE4Ny40IDExMiAxNjQuM0MxMDkgMTQ1LjYgMTA0LjEgMTA5LjMgMTA0LjggMTEwQzEwNSAxMTAuMiAxMDYuMyAxMTMuOSAxMDcuNiAxMTguMkMxMTMuNSAxMzguNiAxMjIuNCAxNjAuMyAxMzAuNSAxNzRDMTM3LjQgMTg1LjcgMTQyLjMgMTkwLjkgMTQ4LjYgMTkyLjVDMTUyLjEgMTkzLjQgMTUzIDE5My4yIDE1Ni43IDE5MC40QzE2Ni43IDE4Mi44IDE3My45IDE2Mi44IDE3Ni44IDEzNUMxNzcuNiAxMjYuOSAxNzcuOCAxMTQuNiAxNzcuNCA5Mi42QzE3Ny4xIDc1LjUgMTc3IDYxLjMgMTc3LjIgNjAuOUMxNzcuNCA2MC41IDE3OC45IDY3LjMgMTgwLjYgNzYuMUMxODYuMSAxMDQuNCAxOTEuMiAxMjEuOSAxOTcuNiAxMzQuMUMyMDQuMiAxNDYuNyAyMTQuMiAxNTEuNiAyMjAuMSAxNDUuMkMyMjUgMTM5LjkgMjI5LjYgMTI2LjkgMjMzIDEwOC4zQzIzNC42IDk5LjYgMjM1LjMgOTIuMiAyMzYuNSA3NC4yQzIzNy40IDYwLjcgMjM4LjEgNTAuNCAyMzguMiA1MC40QzIzOC4zIDUwLjQgMjM4LjYgNTIuOSAyMzguOSA1Ni4xWiIvPjwvc3ZnPg==" />
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Cardinal Systems" />
+<meta property="og:title" content="Cardinal Systems — Personal AI Ecosystem by CarsonJF" />
+<meta property="og:description" content="Yui on every screen, a native Rust/wgpu Pixie Harness, zoomable 3D Fluctlight memory, tunable security classes, sub-40ms Home Assistant reflexes, and 100+ Executor tools." />
+<meta property="og:url" content="https://carsonjf.io/cardinal" />
+<meta property="og:image" content="https://carsonjf.io/cardinal/assets/og-card.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Cardinal Systems — dark obsidian card with the Cardinal dragon mark and Yui fairy silhouette" />
+
+<!-- Twitter / X card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Cardinal Systems — Personal AI Ecosystem by CarsonJF" />
+<meta name="twitter:description" content="Yui on every screen, a native Rust/wgpu Pixie Harness, zoomable 3D Fluctlight memory, tunable security classes, sub-40ms Home Assistant reflexes, and 100+ Executor tools." />
+<meta name="twitter:image" content="https://carsonjf.io/cardinal/assets/og-card.jpg" />
+<meta name="twitter:creator" content="@SirCarsonJF" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Cardinal Systems",
+  "applicationCategory": "DeveloperApplication",
+  "url": "https://carsonjf.io/cardinal",
+  "creator": {
+    "@type": "Person",
+    "name": "CarsonJF",
+    "sameAs": ["https://x.com/SirCarsonJF"]
+  },
+  "description": "A personal AI ecosystem uniting Yui across every screen, Pixie Harness native Rust/wgpu desktop client, Fluctlight interactive 3D Markdown memory, configurable per-tool security classes, sub-40ms Home Assistant reflexes, Augma surfaces, and Executor integrations."
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Michroma&display=swap" rel="stylesheet" />
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+:root {
+  --ink: #f4f7ff;
+  --ink-2: rgba(244, 247, 255, 0.74);
+  --ink-3: rgba(244, 247, 255, 0.48);
+  --cyan: #38d5ea;
+  --sky: #64c5fc;
+  --cobalt: #3b6cf5;
+  --violet: #a78bfa;
+  --yui: #f472b6;
+  --mint: #6ee7b7;
+  --warn: #ff6b5e;
+  --amber: #f7d154;
+
+  --f-disp: 'Michroma', system-ui, sans-serif;
+  --f-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --f-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  background:
+    radial-gradient(125% 740px at 8% 0%, rgba(28, 76, 138, 0.42), rgba(4, 7, 18, 0) 64%),
+    radial-gradient(110% 780px at 90% 19%, rgba(164, 48, 128, 0.30), rgba(4, 7, 18, 0) 62%),
+    radial-gradient(115% 860px at 14% 43%, rgba(36, 98, 174, 0.28), rgba(4, 7, 18, 0) 60%),
+    radial-gradient(115% 880px at 84% 69%, rgba(108, 60, 184, 0.26), rgba(4, 7, 18, 0) 62%),
+    radial-gradient(115% 780px at 26% 87%, rgba(36, 120, 168, 0.22), rgba(4, 7, 18, 0) 58%),
+    radial-gradient(110% 620px at 50% 100%, rgba(154, 46, 124, 0.28), rgba(4, 7, 18, 0) 68%),
+    linear-gradient(180deg, #040712 0%, #070a1b 22%, #090616 46%, #050918 72%, #0a0618 100%);
+  color: var(--ink);
+  font-family: var(--f-sans);
+  font-size: 14.5px;
+  line-height: 1.56;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+:where(.stage) a { color: inherit; text-decoration: none; }
+:where(.stage) button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.stage :focus-visible { outline: 1.5px solid var(--cyan); outline-offset: 3px; }
+
+/* Crisp integer-pixel Bayer 4x4 ordered-dither atmospheric waves (exact 2px cells, asymmetric clouds -> ZERO crease!) */
+#bayer-field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  image-rendering: pixelated;
+  opacity: 0.72;
+}
+
+.arch-rings {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.spine {
+  position: absolute;
+  top: 0; bottom: 0; left: 26px; width: 1px;
+  background: linear-gradient(
+    180deg,
+    rgba(56, 213, 234, 0) 0%,
+    rgba(100, 197, 252, 0.22) 10%,
+    rgba(244, 114, 182, 0.24) 32%,
+    rgba(100, 197, 252, 0.18) 56%,
+    rgba(244, 114, 182, 0.22) 84%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  pointer-events: none;
+  z-index: 2;
+}
+
+.flow { position: relative; z-index: 3; }
+
+.in {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 28px 0 46px;
+}
+
+.chapter { position: relative; padding: 48px 0; }
+.chapter--hero { padding: 0 0 54px; }
+.chapter--tight { padding: 38px 0; }
+.chapter--close { padding: 66px 0 42px; text-align: center; }
+
+.brackets { position: relative; }
+.brackets > .k {
+  position: absolute; width: 12px; height: 12px;
+  border: 0 solid rgba(255, 255, 255, 0.78);
+  pointer-events: none; z-index: 5;
+  transition: width 220ms ease, height 220ms ease, border-color 220ms ease;
+}
+.brackets > .k.tl { top: -1px; left: -1px; border-top-width: 1.5px; border-left-width: 1.5px; }
+.brackets > .k.tr { top: -1px; right: -1px; border-top-width: 1.5px; border-right-width: 1.5px; }
+.brackets > .k.bl { bottom: -1px; left: -1px; border-bottom-width: 1.5px; border-left-width: 1.5px; }
+.brackets > .k.br { bottom: -1px; right: -1px; border-bottom-width: 1.5px; border-right-width: 1.5px; }
+.brackets:hover > .k { width: 16px; height: 16px; border-color: var(--cyan); }
+
+.node-mark {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--f-mono); font-size: 10px; font-weight: 500;
+  letter-spacing: 0.24em; text-transform: uppercase;
+  color: var(--ink-3); margin-bottom: 12px; position: relative;
+}
+.node-mark::before {
+  content: ""; position: absolute; left: -23.5px;
+  width: 7px; height: 7px; border: 1px solid rgba(255, 255, 255, 0.78);
+  background: #000; transform: rotate(45deg);
+}
+.node-mark.pink::before { border-color: var(--yui); background: var(--yui); }
+.node-mark.cyan::before { border-color: var(--cyan); background: var(--cyan); }
+.node-mark.violet::before { border-color: var(--violet); background: var(--violet); }
+
+.headline {
+  margin: 0 0 8px;
+  font-family: var(--f-disp); font-size: clamp(19px, 3.3vw, 27px);
+  font-weight: 400; line-height: 1.24; letter-spacing: 0.04em; color: #ffffff;
+}
+
+.grad-ink {
+  background: linear-gradient(95deg, #ffffff 0%, #64c5fc 48%, #f472b6 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.grad-mint {
+  background: linear-gradient(95deg, #ffffff 0%, #38d5ea 52%, #6ee7b7 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+.punch { margin: 0; max-width: 56ch; color: var(--ink-2); font-size: 14px; }
+
+.micro-tag {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 5px 10px;
+  background: rgba(2, 5, 14, 0.74);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-family: var(--f-mono); font-size: 9.5px; letter-spacing: 0.17em;
+  text-transform: uppercase; color: var(--ink-2);
+  backdrop-filter: blur(6px);
+}
+
+.led-pill {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 6px 12px 6px 8px;
+  background: rgba(2, 5, 16, 0.76);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-family: var(--f-mono); font-size: 10px; letter-spacing: 0.18em;
+  text-transform: uppercase; color: #ffffff;
+  backdrop-filter: blur(6px);
+}
+.led-matrix { width: 21px; height: 21px; display: block; image-rendering: pixelated; }
+
+@keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+.spin-cw { animation: spinCW 56s linear infinite; }
+.spin-ccw { animation: spinCCW 42s linear infinite; }
+
+/* ==========================================================================
+   01. HEADER & GRANDIOSE HERO
+   ========================================================================== */
+
+.nav {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  padding: 15px 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(4, 7, 18, 0.56);
+  backdrop-filter: blur(10px);
+}
+.brand { display: inline-flex; align-items: center; gap: 11px; }
+.brand-mark { width: 24px; height: 28px; flex: none; color: #ffffff; }
+.brand-name { font-family: var(--f-mono); font-size: 10.5px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: #ffffff; }
+.brand-name span { color: var(--ink-3); }
+.nav-links { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.nav-links a { font-family: var(--f-mono); font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-2); transition: color 160ms ease; }
+.nav-links a:hover { color: var(--cyan); }
+
+.hero-stage {
+  position: relative; padding: 48px 28px 0 46px;
+  max-width: 960px; margin: 0 auto; text-align: center;
+}
+.hero-rings {
+  position: absolute; top: -48px; left: 50%; transform: translateX(-50%);
+  width: 600px; height: 600px; pointer-events: none; z-index: 0; opacity: 0.56;
+}
+.hero-content { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; }
+
+.hero-kicker {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--f-mono); font-size: 9.5px; letter-spacing: 0.26em;
+  text-transform: uppercase; color: var(--ink-2); margin-bottom: 14px;
+}
+.hero-kicker i { width: 22px; height: 1px; background: linear-gradient(90deg, transparent, var(--cyan)); }
+.hero-kicker i:last-child { background: linear-gradient(90deg, var(--yui), transparent); }
+
+.hero-title {
+  margin: 0;
+  font-family: var(--f-disp); font-size: clamp(32px, 6.2vw, 56px);
+  font-weight: 400; line-height: 1.08; letter-spacing: 0.08em; color: #ffffff;
+}
+.hero-sub {
+  margin: 14px auto 22px; max-width: 52ch;
+  color: var(--ink-2); font-size: 14.5px; line-height: 1.55;
+}
+.hero-meta-strip {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  flex-wrap: wrap; margin-bottom: 26px;
+}
+
+.reel-frame {
+  position: relative; width: 100%; max-width: 780px; margin: 0 auto;
+  background:
+    radial-gradient(65% 70% at 50% 45%, rgba(56, 213, 234, 0.14), rgba(244, 114, 182, 0.08) 45%, rgba(2, 4, 12, 0.96) 80%),
+    #02040c;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 28px 80px -24px rgba(0, 0, 0, 0.92), 0 0 64px -26px rgba(56, 213, 234, 0.34);
+  overflow: hidden;
+  display: flex; flex-direction: column; justify-content: flex-start;
+  text-align: left;
+}
+.reel-viewport {
+  position: relative; width: 100%; aspect-ratio: 16 / 9;
+  background: #02040c; overflow: hidden; flex: none;
+}
+.reel-rings {
+  position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.72; z-index: 2;
+  transition: opacity 300ms ease;
+}
+.reel-video {
+  position: absolute; inset: 0; z-index: 1;
+  width: 100%; height: 100%; display: block; object-fit: cover;
+  background: #02040c;
+  transition: opacity 360ms ease;
+}
+.reel-frame.is-playing .reel-rings { opacity: 0; }
+.reel-overlay {
+  position: absolute; inset: 0; z-index: 3;
+  display: flex; flex-direction: column; justify-content: space-between;
+  transition: opacity 320ms ease;
+}
+.reel-frame.is-playing .reel-overlay { opacity: 0; pointer-events: none; }
+.reel-dur {
+  font-family: var(--f-mono); font-size: 9px; letter-spacing: 0.14em;
+  color: var(--cyan); padding-left: 4px;
+}
+.reel-hud-top {
+  position: relative; z-index: 2;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 16px;
+}
+.reel-center {
+  position: relative; z-index: 2;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 0 18px 14px;
+}
+.reel-play {
+  display: inline-flex; align-items: center; gap: 14px;
+  padding: 13px 24px;
+  background: rgba(0, 0, 0, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  color: #ffffff;
+  font-family: var(--f-mono); font-size: 11px; font-weight: 600;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  backdrop-filter: blur(8px);
+  transition: border-color 180ms ease, background 180ms ease, color 180ms ease, transform 180ms ease;
+}
+.reel-play:hover { background: #ffffff; color: #000000; border-color: #ffffff; transform: scale(1.03); }
+.reel-tri { width: 0; height: 0; border-top: 5px solid transparent; border-bottom: 5px solid transparent; border-left: 9px solid var(--cyan); }
+.reel-play:hover .reel-tri { border-left-color: #000000; }
+.reel-cap { font-family: var(--f-mono); font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-2); }
+
+.reel-timeline {
+  position: relative; z-index: 2;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(0, 0, 0, 0.78);
+}
+.reel-beat {
+  padding: 10px 12px; border-right: 1px solid rgba(255, 255, 255, 0.10);
+  text-align: left; font-family: var(--f-mono); font-size: 9px;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3);
+  transition: background 150ms ease, color 150ms ease;
+}
+.reel-beat:last-child { border-right: 0; }
+.reel-beat b { display: block; color: var(--ink-2); font-size: 8.5px; margin-bottom: 2px; font-weight: 500; }
+.reel-beat.is-on, .reel-beat:hover { background: rgba(56, 213, 234, 0.12); color: #ffffff; }
+.reel-beat.is-on b { color: var(--cyan); }
+
+/* ==========================================================================
+   02. YUI ON EVERYTHING — REAL 3D SHADED HARDWARE CANVAS TURNTABLE
+   ========================================================================== */
+
+.everything-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 24px;
+  align-items: center;
+}
+.dev-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+.dev-pill {
+  padding: 6px 10px;
+  background: rgba(4, 8, 22, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-family: var(--f-mono); font-size: 9px; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--ink-2);
+  transition: border-color 160ms ease, color 160ms ease, background 160ms ease;
+}
+.dev-pill:hover { border-color: var(--yui); color: #ffffff; }
+.dev-pill.is-active { background: #ffffff; color: #000000; border-color: #ffffff; font-weight: 600; }
+
+.device-stage {
+  position: relative;
+  width: 320px; height: 320px;
+  margin: 0 auto;
+  display: grid; place-items: center;
+}
+.device-rings {
+  position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;
+}
+.device-aperture {
+  position: relative; z-index: 2;
+  width: 300px; height: 300px;
+  border-radius: 50%;
+  overflow: hidden;
+  -webkit-mask-image: radial-gradient(circle, #000 52%, rgba(0, 0, 0, 0.72) 70%, transparent 95%);
+  mask-image: radial-gradient(circle, #000 52%, rgba(0, 0, 0, 0.72) 70%, transparent 95%);
+}
+.device-stage::before {
+  content: ""; position: absolute; inset: 16px; border-radius: 50%;
+  box-shadow: 0 0 64px -12px rgba(244, 114, 182, 0.28), 0 0 88px -24px rgba(56, 213, 234, 0.24);
+  pointer-events: none; z-index: 1;
+}
+#device-3d-video {
+  width: 100%; height: 100%; display: block;
+  object-fit: cover; object-position: 50% 50%;
+}
+
+/* ==========================================================================
+   03. PIXIE HARNESS — INTERACTIVE LIVE VOICE -> TOOL TRACE SIMULATOR
+   ========================================================================== */
+
+.pixie-shell {
+  margin-top: 22px;
+  background: rgba(6, 5, 14, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 28px 80px -28px rgba(0, 0, 0, 0.92), 0 0 44px -22px rgba(244, 114, 182, 0.26);
+}
+.pixie-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 9px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.11);
+  background: rgba(255, 255, 255, 0.02);
+  font-family: var(--f-mono); font-size: 9.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-2);
+}
+.pixie-tabs {
+  display: flex; gap: 6px; flex-wrap: wrap;
+  padding: 10px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.015);
+}
+.px-tab {
+  padding: 5px 10px;
+  font-family: var(--f-mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.14); color: var(--ink-3);
+  transition: border-color 160ms ease, color 160ms ease, background 160ms ease;
+}
+.px-tab:hover { border-color: var(--cyan); color: #ffffff; }
+.px-tab.is-on { background: rgba(56, 213, 234, 0.14); border-color: var(--cyan); color: #ffffff; }
+
+.pixie-grid { display: grid; grid-template-columns: 184px minmax(0, 1fr); }
+.pixie-rail {
+  padding: 20px 14px; border-right: 1px solid rgba(255, 255, 255, 0.10);
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 12px;
+  background: radial-gradient(circle at 50% 40%, rgba(244, 114, 182, 0.14), rgba(0, 0, 0, 0) 72%);
+}
+.px-avatar-stage {
+  position: relative; width: 118px; height: 118px; display: grid; place-items: center;
+}
+.px-avatar-ring {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+}
+.px-phases {
+  width: 100%; display: flex; flex-direction: column; gap: 5px;
+  font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.16em; text-transform: uppercase;
+}
+.px-ph {
+  display: flex; align-items: center; gap: 7px; padding: 4px 7px;
+  color: var(--ink-3); border: 1px solid transparent; transition: all 180ms ease;
+}
+.px-ph i { width: 5px; height: 5px; border-radius: 50%; background: rgba(255, 255, 255, 0.22); flex: none; }
+.px-ph.is-now { color: #ffffff; border-color: rgba(244, 114, 182, 0.45); background: rgba(244, 114, 182, 0.10); }
+.px-ph.is-now i { background: var(--yui); box-shadow: 0 0 8px var(--yui); }
+.px-ph.is-done { color: var(--cyan); }
+.px-ph.is-done i { background: var(--cyan); }
+
+.pixie-pane { padding: 16px 18px; display: flex; flex-direction: column; gap: 12px; }
+
+.px-voice-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid rgba(56, 213, 234, 0.30);
+  background: rgba(8, 16, 30, 0.65);
+}
+.px-voice-copy { font-size: 13px; color: #ffffff; }
+.px-voice-copy small { display: block; font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--cyan); margin-bottom: 3px; }
+
+.px-trace {
+  border-left: 2px solid var(--cyan);
+  padding: 8px 12px;
+  background: rgba(56, 213, 234, 0.06);
+  display: flex; flex-direction: column; gap: 8px;
+}
+.px-step {
+  display: grid; grid-template-columns: 16px 142px minmax(0, 1fr) 52px;
+  align-items: center; gap: 8px;
+  font-family: var(--f-mono); font-size: 10px; letter-spacing: 0.08em;
+  transition: opacity 220ms ease;
+}
+.px-step .st-ic { color: var(--mint); font-weight: 700; }
+.px-step .st-tool { color: #ffffff; font-weight: 600; }
+.px-step .st-arg { color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.px-step .st-ms { text-align: right; color: var(--cyan); }
+.px-step.is-running .st-ic { color: var(--amber); }
+.px-step-bar {
+  grid-column: 2 / 5; height: 3px; background: rgba(255, 255, 255, 0.08); overflow: hidden;
+}
+.px-step-bar > i {
+  display: block; height: 100%;
+  background: linear-gradient(90deg, var(--cyan), var(--yui));
+  transition: width 360ms ease;
+}
+
+.yui-line {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 10px 12px;
+  background: rgba(244, 114, 182, 0.07);
+  border: 1px solid rgba(244, 114, 182, 0.24);
+  font-size: 13.5px; color: #ffffff;
+}
+
+.ptt-bar {
+  margin-top: auto;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 8px 12px;
+  border: 1px solid rgba(244, 114, 182, 0.42);
+  background: rgba(244, 114, 182, 0.08);
+  font-family: var(--f-mono); font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase;
+  cursor: pointer; user-select: none; -webkit-user-select: none;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+.ptt-bar:hover, .ptt-bar.is-held { background: rgba(244, 114, 182, 0.22); border-color: var(--yui); }
+.ptt-bar kbd {
+  display: inline-grid; place-items: center; min-width: 22px; height: 20px; padding: 0 6px;
+  border: 1px solid var(--yui); color: #ffffff; background: rgba(244, 114, 182, 0.22); margin: 0 5px;
+}
+.eq { display: inline-flex; align-items: center; gap: 3px; height: 16px; }
+.eq i { width: 2px; height: 6px; background: linear-gradient(180deg, var(--cyan), var(--yui)); animation: eq 1.1s ease-in-out infinite; }
+.eq i:nth-child(2) { animation-delay: 0.15s; height: 12px; }
+.eq i:nth-child(3) { animation-delay: 0.30s; height: 16px; }
+.eq i:nth-child(4) { animation-delay: 0.45s; height: 10px; }
+.eq i:nth-child(5) { animation-delay: 0.60s; height: 14px; }
+.eq i:nth-child(6) { animation-delay: 0.75s; height: 7px; }
+@keyframes eq { 0%,100% { transform: scaleY(0.42); } 50% { transform: scaleY(1); } }
+
+@keyframes yuiBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.yui-bob { animation: yuiBob 3.6s ease-in-out infinite; }
+
+/* ==========================================================================
+   04. FLUCTLIGHT — INTERACTIVE ZOOMABLE WEBGL2 SPHERE + NOTE INSPECTOR
+   ========================================================================== */
+
+.fluct-stage {
+  position: relative; width: 100%; margin-top: 22px;
+  border-top: 1px solid rgba(100, 197, 252, 0.26);
+  border-bottom: 1px solid rgba(100, 197, 252, 0.26);
+  background: #000000;
+  box-shadow: 0 0 80px -22px rgba(56, 213, 234, 0.22);
+}
+.fluct-canvas-wrap {
+  position: relative; width: 100%; height: 540px;
+  cursor: grab; user-select: none; -webkit-user-select: none; touch-action: none;
+  background: #000000;
+}
+.fluct-canvas-wrap.is-dragging { cursor: grabbing; }
+#fluct-gl { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.fl-overlay { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 2; }
+
+.fl-cluster {
+  position: absolute; left: 0; top: 0;
+  height: 18px; line-height: 16px; padding: 0 7px;
+  font-family: var(--f-mono); font-size: 9px; font-weight: 700;
+  letter-spacing: 0.16em; text-transform: uppercase; color: #f4f8ff;
+  background: rgba(8, 12, 26, 0.74);
+  border: 1px solid rgba(155, 190, 255, 0.22);
+  border-bottom: 1px solid rgba(185, 212, 255, 0.54);
+  text-shadow: 0 0 8px rgba(130, 175, 255, 0.45), 0 1px 2px #000;
+  white-space: nowrap;
+  pointer-events: auto; cursor: pointer;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+.fl-cluster:hover { border-color: var(--cyan); background: rgba(14, 28, 52, 0.90); }
+
+.fl-note {
+  position: absolute; left: 0; top: 0;
+  height: 17px; line-height: 15px; padding: 0 6px;
+  font-family: var(--f-sans); font-size: 9.5px; color: rgba(240, 246, 255, 0.94);
+  background: rgba(14, 20, 38, 0.78); border: 1px solid rgba(180, 205, 255, 0.24);
+  text-shadow: 0 1px 3px #000; white-space: nowrap;
+  pointer-events: auto; cursor: pointer;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+.fl-note:hover, .fl-note.is-selected { border-color: var(--cyan); background: rgba(20, 42, 74, 0.94); color: #ffffff; }
+
+.fl-station {
+  position: absolute; left: 0; top: 0;
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+  pointer-events: auto; cursor: pointer;
+}
+.fl-orb {
+  width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center;
+  background: radial-gradient(circle, rgba(8, 10, 18, 0.94) 52%, color-mix(in srgb, var(--c) 26%, transparent) 68%, rgba(0, 0, 0, 0) 74%);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--c) 62%, transparent), 0 0 24px color-mix(in srgb, var(--c) 56%, transparent), inset 0 0 12px color-mix(in srgb, var(--c) 34%, transparent);
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+.fl-station:hover .fl-orb {
+  transform: scale(1.08);
+  box-shadow: 0 0 0 1.5px var(--c), 0 0 36px var(--c), inset 0 0 16px color-mix(in srgb, var(--c) 50%, transparent);
+}
+.fl-sname { font-family: var(--f-mono); font-size: 8.5px; font-weight: 700; letter-spacing: 0.18em; color: #ffffff; text-shadow: 0 0 10px var(--c), 0 0 3px #000; }
+.fl-skind { font-family: var(--f-mono); font-size: 7px; letter-spacing: 0.2em; color: rgba(222, 232, 255, 0.56); }
+
+.fl-hud-top { position: absolute; top: 12px; left: 14px; right: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; pointer-events: none; z-index: 4; flex-wrap: wrap; }
+.fl-hud-brand { pointer-events: auto; display: inline-flex; align-items: center; gap: 10px; padding: 6px 10px; background: rgba(0, 0, 0, 0.84); border: 1px solid rgba(255, 255, 255, 0.18); font-family: var(--f-mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; }
+.fl-hud-brand b { color: #ffffff; letter-spacing: 0.24em; font-weight: 600; font-size: 10px; }
+.fl-hud-brand span { color: var(--ink-3); }
+
+.fl-agents-bar { pointer-events: auto; display: inline-flex; align-items: center; gap: 3px; padding: 4px 6px; background: rgba(0, 0, 0, 0.84); border: 1px solid rgba(255, 255, 255, 0.18); }
+.fl-agent-btn { display: inline-flex; align-items: center; gap: 5px; padding: 4px 6px; font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2); border: 1px solid transparent; transition: border-color 150ms ease, color 150ms ease; }
+.fl-agent-btn i { width: 6px; height: 6px; border-radius: 50%; display: block; }
+.fl-agent-btn:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.45); }
+
+.fl-hud-bot { position: absolute; left: 14px; right: 14px; bottom: 12px; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; pointer-events: none; z-index: 4; }
+.fl-ctl-group { pointer-events: auto; display: flex; flex-direction: column; gap: 5px; align-items: flex-start; }
+.fl-ctl-btns { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+.fl-ctl { padding: 5px 9px; background: rgba(0, 0, 0, 0.86); border: 1px solid rgba(255, 255, 255, 0.22); font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-2); transition: border-color 140ms ease, color 140ms ease; }
+.fl-ctl:hover { border-color: var(--cyan); color: #ffffff; }
+.fl-ctl.is-sq { min-width: 26px; padding: 5px 0; text-align: center; font-size: 11px; font-weight: 600; color: #ffffff; }
+.fl-zoom-readout { font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.14em; color: var(--cyan); padding: 0 4px; }
+.fl-hint { font-family: var(--f-mono); font-size: 8px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--ink-3); }
+
+.fl-feed { pointer-events: auto; width: 236px; background: rgba(2, 4, 12, 0.88); border: 1px solid rgba(255, 255, 255, 0.18); backdrop-filter: blur(6px); }
+.fl-feed-head { display: flex; align-items: center; justify-content: space-between; padding: 5px 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); font-family: var(--f-mono); font-size: 8px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-3); }
+.fl-feed-rows { display: flex; flex-direction: column; }
+.fl-feed-row { display: flex; align-items: center; gap: 6px; padding: 4px 8px; border-top: 1px solid rgba(255, 255, 255, 0.06); font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.05em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fl-feed-row:first-child { border-top: 0; }
+.fl-op { padding: 1px 4px; font-size: 7.5px; letter-spacing: 0.12em; border: 1px solid rgba(255, 255, 255, 0.36); color: var(--ink-2); }
+.fl-op.is-write { background: #ffffff; color: #000000; border-color: #ffffff; font-weight: 600; }
+
+/* Note Inspector drawer inside Fluctlight (opens when clicking a note or zooming into a cluster) */
+.fl-inspector {
+  position: absolute; top: 58px; left: 14px; width: 248px; z-index: 6;
+  background: rgba(4, 8, 22, 0.93);
+  border: 1px solid rgba(56, 213, 234, 0.45);
+  backdrop-filter: blur(10px);
+  padding: 12px 13px;
+  display: none;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.78);
+}
+.fl-inspector.is-open { display: block; }
+.fl-ins-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding-bottom: 7px; margin-bottom: 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.fl-ins-cluster { font-family: var(--f-mono); font-size: 8px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--cyan); }
+.fl-ins-close { font-family: var(--f-mono); font-size: 9px; padding: 2px 6px; border: 1px solid rgba(255, 255, 255, 0.22); color: var(--ink-2); }
+.fl-ins-close:hover { border-color: var(--cyan); color: #ffffff; }
+.fl-ins-title { margin: 0 0 6px; font-family: var(--f-disp); font-size: 12.5px; color: #ffffff; letter-spacing: 0.04em; }
+.fl-ins-body { margin: 0 0 10px; font-size: 11.5px; line-height: 1.5; color: var(--ink-2); }
+.fl-ins-links { display: flex; flex-wrap: wrap; gap: 5px; }
+.fl-ins-link {
+  padding: 3px 6px; font-family: var(--f-mono); font-size: 8px; letter-spacing: 0.10em;
+  background: rgba(56, 213, 234, 0.10); border: 1px solid rgba(56, 213, 234, 0.34); color: var(--sky);
+}
+.fl-ins-link:hover { background: rgba(56, 213, 234, 0.22); color: #ffffff; }
+
+/* ==========================================================================
+   05. CARDINAL CORE — CLEAN OPEN EDITORIAL LAYOUT
+   ========================================================================== */
+
+.core-split {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+}
+.core-emblem {
+  position: relative; width: 184px; height: 184px; margin: 0 auto; display: grid; place-items: center;
+}
+.core-rows { display: flex; flex-direction: column; }
+.core-row {
+  display: grid; grid-template-columns: 32px 156px minmax(0, 1fr);
+  align-items: baseline; gap: 10px; padding: 12px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.11);
+}
+.core-row:last-child { border-bottom: 1px solid rgba(255, 255, 255, 0.11); }
+.core-row .n { font-family: var(--f-mono); font-size: 10px; color: var(--cyan); letter-spacing: 0.12em; }
+.core-row strong { font-family: var(--f-mono); font-size: 10.5px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #ffffff; }
+.core-row span { font-size: 13px; color: var(--ink-2); }
+.agent-ticker { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* ==========================================================================
+   06. CONFIGURABLE SECURITY — PERMISSION CLASSES & ANIMATED DROPDOWN
+   ========================================================================== */
+
+.sec-console {
+  position: relative;
+  z-index: 12;
+  margin-top: 22px;
+  background: rgba(5, 7, 18, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.20);
+  backdrop-filter: blur(10px);
+}
+.sec-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.11);
+  font-family: var(--f-mono); font-size: 9.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-3);
+}
+.sec-presets { display: flex; gap: 6px; flex-wrap: wrap; }
+.sec-preset {
+  padding: 4px 8px; border: 1px solid rgba(255, 255, 255, 0.16);
+  font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.14em; color: var(--ink-2);
+}
+.sec-preset:hover, .sec-preset.is-on { border-color: var(--cyan); color: #ffffff; background: rgba(56, 213, 234, 0.14); }
+
+.sec-matrix { display: flex; flex-direction: column; }
+.sec-row {
+  position: relative;
+  display: grid; grid-template-columns: 168px minmax(0, 1fr) 174px;
+  align-items: center; gap: 14px;
+  padding: 13px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.sec-row:first-child { border-top: 0; }
+.sec-tool { font-family: var(--f-mono); font-size: 10.5px; font-weight: 600; letter-spacing: 0.10em; color: #ffffff; }
+.sec-tool small { display: block; font-size: 8.5px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); margin-top: 2px; }
+.sec-desc { font-size: 12.5px; color: var(--ink-2); }
+
+/* Custom animated permission-class dropdown */
+.perm-wrap { position: relative; }
+.perm-btn {
+  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 7px 10px;
+  background: rgba(2, 5, 14, 0.90);
+  border: 1px solid var(--pc, var(--cyan));
+  font-family: var(--f-mono); font-size: 9px; font-weight: 600;
+  letter-spacing: 0.15em; text-transform: uppercase; color: var(--pc, var(--cyan));
+  transition: box-shadow 180ms ease, background 180ms ease;
+}
+.perm-btn:hover { box-shadow: 0 0 18px -6px var(--pc, var(--cyan)); }
+.perm-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--pc, var(--cyan)); flex: none; }
+.perm-label { flex: 1; text-align: left; }
+.perm-chev { opacity: 0.7; font-size: 9px; }
+
+.perm-menu {
+  position: absolute; top: calc(100% + 4px); right: 0; width: 236px; z-index: 30;
+  background: rgba(4, 7, 18, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.90);
+  display: none; flex-direction: column;
+}
+.perm-wrap--up .perm-menu { top: auto; bottom: calc(100% + 4px); }
+.perm-wrap.is-open .perm-menu { display: flex; }
+.perm-opt {
+  display: flex; flex-direction: column; gap: 2px; text-align: left;
+  padding: 8px 10px; border-top: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background 140ms ease;
+}
+.perm-opt:first-child { border-top: 0; }
+.perm-opt:hover, .perm-opt.is-hi { background: rgba(255, 255, 255, 0.08); }
+.perm-opt b { display: flex; align-items: center; gap: 7px; font-family: var(--f-mono); font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--oc); }
+.perm-opt b::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--oc); }
+.perm-opt span { font-size: 11px; color: var(--ink-3); padding-left: 13px; }
+
+.sec-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  padding: 11px 16px; border-top: 1px solid rgba(255, 255, 255, 0.11);
+  background: rgba(255, 255, 255, 0.02);
+  font-family: var(--f-mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3);
+}
+.safety-pills { margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* ==========================================================================
+   07. HOME ASSISTANT, AUGMA & EXECUTOR — REAL TELEMETRY & ECOSYSTEM MESH
+   ========================================================================== */
+
+.stat-strip {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(4, 8, 22, 0.56);
+  backdrop-filter: blur(6px);
+}
+.stat-cell {
+  padding: 18px 14px;
+  border-right: 1px solid rgba(255, 255, 255, 0.10);
+}
+.stat-cell:last-child { border-right: 0; }
+.stat-num {
+  font-family: var(--f-disp); font-size: clamp(20px, 3vw, 27px); line-height: 1.1;
+  letter-spacing: 0.03em; color: #ffffff; margin-bottom: 6px;
+}
+.stat-label {
+  font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--cyan); margin-bottom: 4px;
+}
+.stat-sub { font-size: 12px; color: var(--ink-3); line-height: 1.4; }
+
+.bridge-grid {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.bridge-card {
+  padding: 18px 18px 16px;
+  background: rgba(4, 8, 22, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+}
+.bridge-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin-bottom: 10px;
+}
+.bridge-head strong {
+  font-family: var(--f-mono); font-size: 10.5px; font-weight: 600;
+  letter-spacing: 0.18em; text-transform: uppercase; color: #ffffff;
+}
+.bridge-head span {
+  font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--cyan);
+}
+.bridge-desc { margin: 0 0 12px; font-size: 13px; color: var(--ink-2); }
+.bridge-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.bridge-tag {
+  padding: 4px 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ink-2);
+}
+
+/* ==========================================================================
+   08. CLOSING HORIZON + X (@SirCarsonJF) + CREDITS BUTTON BELOW
+   ========================================================================== */
+
+.close-inner { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 0 24px; position: relative; }
+.close-dragon { width: 34px; height: 40px; color: #ffffff; margin-bottom: 4px; }
+
+.x-cta {
+  margin-top: 6px; display: inline-flex; align-items: center; gap: 12px;
+  padding: 14px 26px; background: #ffffff; color: #000000; border: 1px solid #ffffff;
+  font-family: var(--f-mono); font-size: 11.5px; font-weight: 600;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  transition: background 200ms ease, color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+.x-cta:hover, .x-cta:focus-visible { background: #000000; color: #ffffff; border-color: var(--cyan); box-shadow: 0 0 28px -6px rgba(56, 213, 234, 0.55); }
+
+.credits-cta {
+  margin-top: 2px; display: inline-flex; align-items: center; gap: 8px;
+  padding: 9px 18px;
+  background: rgba(4, 8, 22, 0.72); border: 1px solid rgba(255, 255, 255, 0.22);
+  font-family: var(--f-mono); font-size: 9.5px; font-weight: 500;
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-2);
+  transition: border-color 180ms ease, color 180ms ease, background 180ms ease;
+}
+.credits-cta:hover { border-color: var(--cyan); color: #ffffff; background: rgba(56, 213, 234, 0.12); }
+
+.foot-rule {
+  margin-top: 34px; width: 100%; max-width: 680px;
+  display: flex; align-items: center; gap: 16px;
+  font-family: var(--f-mono); font-size: 9px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-3);
+}
+.foot-rule::before, .foot-rule::after { content: ""; flex: 1; height: 1px; background: rgba(255, 255, 255, 0.14); }
+
+@media (max-width: 680px) {
+  .spine { left: 14px; }
+  .in { padding: 0 16px 0 28px; }
+  .hero-stage { padding: 34px 16px 0 28px; }
+  .hero-rings { top: 4px; width: 470px; height: 470px; opacity: 0.38; }
+  .nav { padding: 12px 16px 10px 28px; gap: 8px; flex-wrap: wrap; row-gap: 9px; }
+  .brand-name { font-size: 9px; letter-spacing: 0.16em; white-space: nowrap; }
+  .nav-links { width: 100%; justify-content: space-between; gap: 6px; }
+  .nav-links a { font-size: 8px; letter-spacing: 0.12em; }
+  .reel-hud-top { padding: 10px 12px; }
+  .reel-play { padding: 10px 14px; gap: 9px; font-size: 9px; letter-spacing: 0.14em; }
+  .reel-dur { font-size: 8px; }
+  .reel-cap { font-size: 8px; letter-spacing: 0.12em; }
+  .reel-center { padding: 0 12px 10px; gap: 6px; }
+  .reel-overlay { background: linear-gradient(180deg, rgba(2, 4, 12, 0) 52%, rgba(2, 4, 12, 0.88) 100%); }
+  .node-mark::before { left: -17.5px; }
+  .everything-grid, .pixie-grid, .core-split, .bridge-grid { grid-template-columns: 1fr; }
+  .pixie-rail { border-right: 0; border-bottom: 1px solid rgba(255, 255, 255, 0.10); }
+  .core-row { grid-template-columns: 28px minmax(0, 1fr); row-gap: 4px; }
+  .core-row .n { grid-column: 1; grid-row: 1; }
+  .core-row strong { grid-column: 2; grid-row: 1; }
+  .core-row > span:last-child { grid-column: 2; grid-row: 2; }
+  .sec-row { grid-template-columns: 1fr; gap: 8px; }
+  .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat-cell:nth-child(2) { border-right: 0; }
+  .stat-cell:nth-child(1), .stat-cell:nth-child(2) { border-bottom: 1px solid rgba(255, 255, 255, 0.10); }
+  .reel-timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fl-feed { display: none; }
+  .fluct-canvas-wrap { height: 470px; }
+  .credits-list { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin-cw, .spin-ccw, .yui-bob, .eq i { animation: none !important; }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Exact Cardinal Systems dragon head (never redrawn, never glows) -->
+    <symbol id="cardinal-dragon" viewBox="0 0 512 608">
+      <path fill="currentColor" d="M238.9 56.1C239.2 59.3 239.8 66.8 240.3 72.7C241.7 91.6 244.1 101.7 248.4 107.1C250.3 109.4 252.9 111.7 254.2 112.2C258.5 113.8 264.6 107.1 267.9 97.2C270.4 89.4 271.5 81.3 272.7 64.5C273.3 54.6 273.8 50.6 274 52.8C274.2 54.8 274.7 63.3 275.2 71.7C276.2 91.5 277.3 101.4 279.6 112.9C284 134.9 289.2 146.9 294.7 148.2C297.5 148.8 302.1 146.7 306.7 142.4C316.9 133.1 323.5 115.3 331.2 76.1C332.9 67.3 334.4 60.5 334.6 60.9C334.8 61.3 334.7 75.5 334.4 92.6C334 114.6 334.2 126.9 335 135C337.9 162.8 345.1 182.8 355.1 190.4C358.8 193.2 359.7 193.4 363.2 192.5C369 191.1 373.2 187.2 379.5 177.2C387.8 164 397.7 140.4 404.2 118.2C405.5 113.9 406.8 110.2 407 110C407.7 109.3 402.8 145.6 399.8 164.3C395.9 187.6 389.9 209.2 385.1 217C383.8 219.1 384.6 219.9 390.9 222.4C408 229.1 416.2 232.9 415.7 233.9C414.6 236 408.8 242 404.2 245.9C401.2 248.4 397.5 251.4 395.9 252.6C394.3 253.7 393.1 255 393.3 255.4C393.5 255.8 399.1 257.4 405.9 258.9C416.8 261.4 418.2 261.9 418 263.4C417.8 265.1 407.4 275 398.9 281.4C391.4 287.2 389.4 289.2 390.5 290.1C390.8 290.4 398.7 291.7 408 292.9C417.4 294.1 426.3 295.4 427.8 295.8L430.6 296.4L429.4 298C427.9 300 417.4 310.7 411.5 316.2C403.5 323.7 392.4 333 386.6 337L383.5 339.2L389.1 340.1C400.7 341.9 405.6 342.9 410.7 344.2C413.4 344.9 415.8 345.6 416 345.7C416.2 345.9 415.6 347.5 414.7 349.3C412.5 353.3 402.9 365.4 396 372.9C385.8 383.9 369.5 397.9 361.9 402.2C360.8 402.8 358.8 404 357.3 404.9C354.9 406.4 355 406.5 359.7 407.6C374.1 410.8 389 415.5 394.4 418.5C396.2 419.6 396.3 419.8 395.3 421.3C391 428.3 379.2 440.1 365.8 450.9C351.2 462.5 334.4 472.7 325.1 475.5C322.2 476.3 319.9 477.3 319.9 477.5C319.9 477.8 320.5 478.2 321.1 478.5C324.6 479.8 332.9 485.9 335.5 489.2C338.8 493.3 338.8 494.6 335.2 499.9C330.7 506.6 320.2 517 311 523.9C298.8 533 295.6 534.7 284.7 537.5C277.6 539.3 271.2 541.5 268.2 543.1C263.6 545.6 259.2 550.2 257.1 554.7C256 557.2 255.8 557.2 254.9 555.2C252.9 550.3 248.1 545.4 243.4 543.1C240.3 541.5 234 539.3 227.1 537.6C215.9 534.8 213.1 533.3 201 524.2C191.5 517.1 181 506.7 176.6 500C173 494.6 173 493.3 176.3 489.2C178.9 485.9 187.2 479.8 190.7 478.5C191.4 478.2 191.9 477.8 191.9 477.5C191.9 477.3 189.4 476.3 186.4 475.4C178.5 472.9 164.1 464.5 151.9 455.3C135.7 443.1 121.3 429.2 116.5 421.3C115.6 419.8 115.6 419.6 117.4 418.5C122.9 415.4 137.4 410.9 152.3 407.5C155.1 406.9 157.3 406.2 157.3 406.1C157.3 406 154.9 404.5 151.9 402.7C142.3 397 125.1 382.5 113.8 370.5C108.4 364.8 97.6 351 96.3 348.3L95.3 346.1L98.3 345.1C101.6 344.1 112.1 341.7 122.7 340.1L128.3 339.2L125.2 337C119.4 333 108.3 323.7 100.3 316.2C94.4 310.7 83.9 300 82.4 298L81.2 296.4L84.7 295.6C88.3 294.9 99.6 293.3 115.3 291.3C118.6 290.9 121.5 290.4 121.6 290.2C122.7 289.1 120.7 287.2 112.6 281.1C104.2 274.8 94.3 265.2 93.7 263C93.5 262.1 95.3 261.4 102.9 259.6C116.7 256.5 118.4 256 118.5 255.1C118.6 254.6 117.3 253.3 115.6 252.1C108.6 247.3 95.7 235.1 95.7 233.4C95.7 232.9 101.4 230.2 115.7 224.6C125.1 220.9 127.6 219.5 127.6 218.5C127.6 218.2 126.9 216.9 126.1 215.6C121.7 208.1 116 187.4 112 164.3C109 145.6 104.1 109.3 104.8 110C105 110.2 106.3 113.9 107.6 118.2C113.5 138.6 122.4 160.3 130.5 174C137.4 185.7 142.3 190.9 148.6 192.5C152.1 193.4 153 193.2 156.7 190.4C166.7 182.8 173.9 162.8 176.8 135C177.6 126.9 177.8 114.6 177.4 92.6C177.1 75.5 177 61.3 177.2 60.9C177.4 60.5 178.9 67.3 180.6 76.1C186.1 104.4 191.2 121.9 197.6 134.1C204.2 146.7 214.2 151.6 220.1 145.2C225 139.9 229.6 126.9 233 108.3C234.6 99.6 235.3 92.2 236.5 74.2C237.4 60.7 238.1 50.4 238.2 50.4C238.3 50.4 238.6 52.9 238.9 56.1Z"/>
+    </symbol>
+
+    <!-- Exact native-app Yui fairy silhouette (figures.json yui-fairy) -->
+    <linearGradient id="yui-grad" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#ff3a8a"/>
+      <stop offset="55%" stop-color="#ff5cad"/>
+      <stop offset="100%" stop-color="#ff85c8"/>
+    </linearGradient>
+    <symbol id="yui-fairy" viewBox="0 0 116 80">
+      <g fill="url(#yui-grad)">
+        <path d="M51 39 C38 22 14 7 6 12 C-1 17 5 35 19 42 C31 48 45 45 51 42 Z"/>
+        <path d="M50 45 C36 44 17 52 15 62 C13 71 25 76 38 69 C48 63 52 54 53 47 Z"/>
+        <path d="M65 39 C78 22 102 7 110 12 C117 17 111 35 97 42 C85 48 71 45 65 42 Z"/>
+        <path d="M66 45 C80 44 99 52 101 62 C103 71 91 76 78 69 C68 63 64 54 63 47 Z"/>
+        <circle cx="58" cy="40" r="24"/>
+      </g>
+      <rect x="47" y="33.5" width="7.2" height="12.5" rx="3.6" fill="#181825"/>
+      <rect x="61.8" y="33.5" width="7.2" height="12.5" rx="3.6" fill="#181825"/>
+    </symbol>
+
+    <!-- Exact Pixie figures.json agent icons for Fluctlight stations -->
+    <symbol id="fig-rocket" viewBox="0 0 80 80">
+      <path d="M40 12 C49 20 53 33 53 47 L53 56 L27 56 L27 47 C27 33 31 20 40 12 Z" fill="#8B74FF"/>
+      <path d="M27 45 L17 57 L27 56 Z" fill="#8B74FF"/>
+      <path d="M53 45 L63 57 L53 56 Z" fill="#8B74FF"/>
+      <path d="M35 56 L40 69 L45 56 Z" fill="#C4B5FD"/>
+      <rect x="33.8" y="33" width="4.4" height="9" rx="2.2" fill="#181825"/>
+      <rect x="41.8" y="33" width="4.4" height="9" rx="2.2" fill="#181825"/>
+    </symbol>
+    <symbol id="fig-book" viewBox="0 0 80 80">
+      <path d="M16 26 C24 22 33 23 40 27 L40 58 C33 54 24 53 16 57 Z" fill="#8FE3B0"/>
+      <path d="M64 26 C56 22 47 23 40 27 L40 58 C47 54 56 53 64 57 Z" fill="#8FE3B0"/>
+      <line x1="40" y1="27" x2="40" y2="58" stroke="#181825" stroke-width="2.5"/>
+      <rect x="26" y="37" width="4.2" height="8.5" rx="2.1" fill="#181825"/>
+      <rect x="49.8" y="37" width="4.2" height="8.5" rx="2.1" fill="#181825"/>
+    </symbol>
+    <symbol id="fig-brain" viewBox="0 0 80 80">
+      <path d="M24 38 C18 35 18 24 26 22 C28 15 39 15 41 21 C46 15 57 18 57 25 C64 27 64 38 58 41 C62 49 54 58 46 56 C43 61 34 61 32 56 C23 58 17 49 22 42 Z" fill="#FF7A90"/>
+      <rect x="33.5" y="35" width="4.4" height="8.8" rx="2.2" fill="#181825"/>
+      <rect x="42.5" y="35" width="4.4" height="8.8" rx="2.2" fill="#181825"/>
+    </symbol>
+    <symbol id="fig-sprout" viewBox="0 0 80 80">
+      <path d="M40 37 C30 28 19 25 18 19 C17 13 30 14 40 26 Z" fill="#F7D154"/>
+      <path d="M40 35 C50 25 61 23 62 17 C63 11 50 13 40 25 Z" fill="#F7D154"/>
+      <rect x="37.5" y="29" width="5" height="17" rx="2.5" fill="#F7D154"/>
+      <path d="M24 44 L56 44 L52 64 C51.5 66.5 49.5 68 47 68 L33 68 C30.5 68 28.5 66.5 28 64 Z" fill="#F7D154"/>
+      <rect x="33.5" y="51" width="4.2" height="8.5" rx="2.1" fill="#181825"/>
+      <rect x="42.3" y="51" width="4.2" height="8.5" rx="2.1" fill="#181825"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="stage" id="stage">
+  <!-- Crisp integer 2px Bayer 4x4 ordered-dither atmospheric waves (asymmetric clouds -> ZERO crease!) -->
+  <canvas id="bayer-field" aria-hidden="true"></canvas>
+
+  <!-- Subtle circular architecture motifs weaving down the scroll -->
+  <svg class="arch-rings" style="top:960px;right:-140px;width:440px;height:440px;opacity:0.34" viewBox="0 0 440 440" fill="none" aria-hidden="true">
+    <circle cx="220" cy="220" r="206" stroke="rgba(244,114,182,0.52)" stroke-width="1" stroke-dasharray="110 26 24 38"/>
+    <circle cx="220" cy="220" r="168" stroke="rgba(100,197,252,0.36)" stroke-width="1" stroke-dasharray="54 22 14 30"/>
+    <polygon points="220,10 225,15 220,20 215,15" fill="#f472b6"/>
+  </svg>
+
+  <svg class="arch-rings" style="top:2960px;left:-150px;width:420px;height:420px;opacity:0.28" viewBox="0 0 420 420" fill="none" aria-hidden="true">
+    <circle cx="210" cy="210" r="196" stroke="rgba(56,213,234,0.44)" stroke-width="1" stroke-dasharray="90 30 18 32"/>
+    <circle cx="210" cy="210" r="144" stroke="rgba(167,139,250,0.40)" stroke-width="1" stroke-dasharray="44 18"/>
+  </svg>
+
+  <div class="spine" aria-hidden="true"></div>
+
+  <div class="flow">
+
+    <!-- 01. HEADER & GRANDIOSE PRODUCT-FILM HERO -->
+    <header class="chapter chapter--hero">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="#top" id="top">
+          <svg class="brand-mark" aria-hidden="true"><use href="#cardinal-dragon"/></svg>
+          <span class="brand-name"><span>[</span> CARDINAL SYSTEMS <span>]</span></span>
+        </a>
+        <div class="nav-links">
+          <a href="#yui">Yui</a>
+          <a href="#fluctlight">Fluctlight</a>
+          <a href="#security">Security</a>
+          <a href="#integrations">Stack</a>
+          <a href="https://x.com/SirCarsonJF" target="_blank" rel="noopener noreferrer">X</a>
+        </div>
+      </nav>
+
+      <div class="hero-stage">
+        <svg class="hero-rings" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+          <g class="spin-cw" style="transform-origin:300px 300px">
+            <circle cx="300" cy="300" r="286" stroke="rgba(100,197,252,0.34)" stroke-width="1" stroke-dasharray="140 36 32 48 160 40"/>
+            <line x1="300" y1="6" x2="300" y2="22" stroke="rgba(255,255,255,0.52)" stroke-width="1"/>
+            <line x1="300" y1="578" x2="300" y2="594" stroke="rgba(255,255,255,0.52)" stroke-width="1"/>
+          </g>
+          <g class="spin-ccw" style="transform-origin:300px 300px">
+            <circle cx="300" cy="300" r="236" stroke="rgba(244,114,182,0.34)" stroke-width="1" stroke-dasharray="76 28 18 36 108 30"/>
+            <polygon points="536,300 541,305 536,310 531,305" fill="#ffffff"/>
+          </g>
+          <circle cx="300" cy="300" r="186" stroke="rgba(255,255,255,0.12)" stroke-width="0.8"/>
+        </svg>
+
+        <div class="hero-content">
+          <div class="hero-kicker"><i></i>BUILT BY CARSONJF // PERSONAL AI ECOSYSTEM<i></i></div>
+          <h1 class="hero-title">CARDINAL<br /><span class="grad-ink">SYSTEMS</span></h1>
+          <p class="hero-sub">
+            Agents with real tools, zoomable 3D memory, tunable autonomy, and a companion who lives on every screen you touch.
+          </p>
+
+          <div class="hero-meta-strip">
+            <span class="led-pill">
+              <canvas class="led-matrix" data-led="pulse" data-color="#38d5ea"></canvas>
+              SYSTEM LIVE
+            </span>
+            <span class="micro-tag">RUST · WGPU</span>
+            <span class="micro-tag">WEBGL 2 MEMORY</span>
+            <span class="micro-tag">HOME ASSISTANT + EXECUTOR</span>
+          </div>
+        </div>
+
+        <section class="brackets reel-frame" id="hero-reel" aria-label="Cardinal Systems product film">
+          <span class="k tl"></span><span class="k tr"></span><span class="k bl"></span><span class="k br"></span>
+
+          <div class="reel-viewport">
+            <video id="hero-film" class="reel-video" playsinline preload="metadata" poster="assets/cardinal-film-poster.jpg">
+              <source src="assets/cardinal-product-film.mp4" type="video/mp4" />
+            </video>
+
+            <svg class="reel-rings" viewBox="0 0 780 438" fill="none" aria-hidden="true">
+              <g class="spin-cw" style="transform-origin:390px 219px">
+                <circle cx="390" cy="219" r="176" stroke="rgba(56,213,234,0.36)" stroke-width="1" stroke-dasharray="88 28 16 32"/>
+              </g>
+              <g class="spin-ccw" style="transform-origin:390px 219px">
+                <circle cx="390" cy="219" r="134" stroke="rgba(244,114,182,0.40)" stroke-width="1" stroke-dasharray="52 24 14 26"/>
+              </g>
+              <line x1="390" y1="118" x2="390" y2="134" stroke="rgba(255,255,255,0.45)" stroke-width="1"/>
+              <line x1="390" y1="304" x2="390" y2="320" stroke="rgba(255,255,255,0.45)" stroke-width="1"/>
+            </svg>
+
+            <div class="reel-overlay" id="reel-overlay">
+              <div class="reel-hud-top">
+                <span class="micro-tag">PRODUCT FILM // CARDINAL SYSTEMS</span>
+                <span class="micro-tag" style="color:var(--cyan)">01:32 · AUDIO + 3D CYCLES</span>
+              </div>
+
+              <div class="reel-center">
+                <button type="button" class="reel-play" id="reel-play" aria-label="Play the Cardinal Systems product film with audio">
+                  <span class="reel-tri" aria-hidden="true"></span>
+                  <span>Play Product Film</span>
+                  <span class="reel-dur" id="reel-duration">01:32</span>
+                </button>
+                <span class="reel-cap" id="reel-cap">00:14 — Yui across every screen you already own</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reel-timeline" role="group" aria-label="Film chapters">
+            <button type="button" class="reel-beat is-on" data-chapter="yui" data-seek="13.9" data-cap="00:14 — Yui across every screen you already own"><b>00:14</b>Yui Everywhere</button>
+            <button type="button" class="reel-beat" data-chapter="gift" data-seek="38.5" data-cap="00:39 — Birthday gift demo: Fluctlight, budget, gifts &amp; dinner"><b>00:39</b>Birthday Gift Demo</button>
+            <button type="button" class="reel-beat" data-chapter="memory" data-seek="60.7" data-cap="01:01 — Fluctlight memory: plain Markdown &amp; read audit"><b>01:01</b>Fluctlight Memory</button>
+            <button type="button" class="reel-beat" data-chapter="carson" data-seek="75.9" data-cap="01:16 — Built by CarsonJF — Cardinal Systems"><b>01:16</b>Built by CarsonJF</button>
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- 02. YUI ON EVERYTHING — REAL BLENDER 5.2 CYCLES 60FPS DEVICE TURNTABLE -->
+      <section id="yui" class="chapter" data-section="yui-everything">
+        <div class="in">
+          <div class="node-mark pink">02 // AMBIENT COMPANION</div>
+
+          <div class="everything-grid">
+            <div>
+              <span class="led-pill" style="margin-bottom:14px">
+                <canvas class="led-matrix" data-led="voice" data-color="#f472b6"></canvas>
+                <span id="yui-cycle">YUI · LISTENING ..</span>
+              </span>
+              <h2 class="headline">Yui on <span class="grad-ink">everything.</span></h2>
+              <p class="punch">
+                One persistent brain, one pink Fresnel face — extruded across your smart speaker, smartwatch, laptop, phone, desktop, and living-room TV.
+              </p>
+
+              <div class="dev-pills" id="dev-pills" role="group" aria-label="Select a device">
+                <button type="button" class="dev-pill is-active" data-dev="0" aria-pressed="true">Echo Spot</button>
+                <button type="button" class="dev-pill" data-dev="1" aria-pressed="false">Watch</button>
+                <button type="button" class="dev-pill" data-dev="2" aria-pressed="false">Laptop</button>
+                <button type="button" class="dev-pill" data-dev="3" aria-pressed="false">Phone</button>
+                <button type="button" class="dev-pill" data-dev="4" aria-pressed="false">Desktop</button>
+                <button type="button" class="dev-pill" data-dev="5" aria-pressed="false">TV</button>
+              </div>
+              <div style="margin-top:10px;font-family:var(--f-mono);font-size:9px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-3)" id="dev-caption">
+                ECHO SPOT // ROUND OLED · AMBIENT WAKE
+              </div>
+            </div>
+
+            <div class="device-stage" role="group" aria-label="3D rotating showcase of Yui across devices">
+              <svg class="device-rings" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+                <g class="spin-cw" style="transform-origin:160px 160px">
+                  <circle cx="160" cy="160" r="150" stroke="rgba(255,255,255,0.20)" stroke-width="0.9" stroke-dasharray="84 26 24 40 96 28"/>
+                  <polygon points="160,6 164,10 160,14 156,10" fill="#ffffff"/>
+                </g>
+                <g class="spin-ccw" style="transform-origin:160px 160px">
+                  <circle cx="160" cy="160" r="128" stroke="rgba(244,114,182,0.44)" stroke-width="1.1" stroke-dasharray="52 24 18 28"/>
+                </g>
+              </svg>
+              <div class="device-aperture">
+                <video id="device-3d-video" role="img" autoplay loop muted playsinline preload="auto" aria-label="Blender Cycles turntable of Yui running on six devices">
+                  <source src="assets/yui-devices-whipspin-web.webm" type="video/webm" />
+                  <source src="assets/yui-devices-whipspin-web.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. PIXIE HARNESS — INTERACTIVE LIVE VOICE -> TOOL PIPELINE -->
+      <section id="desktop" class="chapter chapter--tight" data-section="pixie-harness">
+        <div class="in">
+          <div class="node-mark cyan">03 // PIXIE HARNESS · RUST / WGPU</div>
+          <h2 class="headline">Hold a key. Talk. <span class="grad-ink">Watch every step.</span></h2>
+          <p class="punch">Zero hidden magic — push-to-talk streams your request through live tool calls with millisecond timings and speaks back through a display-rate GPU avatar.</p>
+
+          <div class="brackets pixie-shell">
+            <span class="k tl"></span><span class="k tr"></span><span class="k bl"></span><span class="k br"></span>
+            <div class="pixie-top">
+              <span>◇ PIXIE HARNESS // NATIVE GPU PIPELINE</span>
+              <span style="color:var(--cyan)" id="px-status-top">STAGE 4/4 · SPOKEN REPLY</span>
+            </div>
+
+            <div class="pixie-tabs" role="tablist" aria-label="Try a voice workflow">
+              <button type="button" class="px-tab is-on" data-px="0">01 · Studio + Memory</button>
+              <button type="button" class="px-tab" data-px="1">02 · Inbox + Calendar</button>
+              <button type="button" class="px-tab" data-px="2">03 · Evening Home Scene</button>
+            </div>
+
+            <div class="pixie-grid">
+              <aside class="pixie-rail">
+                <div class="px-avatar-stage">
+                  <svg class="px-avatar-ring" viewBox="0 0 118 118" fill="none" aria-hidden="true">
+                    <circle cx="59" cy="59" r="54" stroke="rgba(244,114,182,0.34)" stroke-width="1" stroke-dasharray="34 14 10 18" class="spin-cw" style="transform-origin:59px 59px"/>
+                    <circle cx="59" cy="59" r="44" stroke="rgba(56,213,234,0.32)" stroke-width="1" stroke-dasharray="20 12" class="spin-ccw" style="transform-origin:59px 59px"/>
+                  </svg>
+                  <svg class="yui-bob" width="76" height="53" aria-hidden="true"><use href="#yui-fairy"/></svg>
+                </div>
+
+                <div class="px-phases" id="px-phases">
+                  <div class="px-ph is-done" data-st="0"><i></i>01 · Capture Voice</div>
+                  <div class="px-ph is-done" data-st="1"><i></i>02 · Plan Tools</div>
+                  <div class="px-ph is-done" data-st="2"><i></i>03 · Run &amp; Trace</div>
+                  <div class="px-ph is-now"  data-st="3"><i></i>04 · Speak Reply</div>
+                </div>
+              </aside>
+
+              <div class="pixie-pane">
+                <div class="px-voice-bar">
+                  <div class="px-voice-copy">
+                    <small>VOICE TRANSCRIPT · PUSH-TO-TALK</small>
+                    <span id="px-prompt">"Dim the studio lights to 30% and save tonight's shot order to Fluctlight."</span>
+                  </div>
+                  <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                </div>
+
+                <div class="px-trace" id="px-trace" role="group" aria-label="Live tool execution waterfall"></div>
+
+                <div class="yui-line">
+                  <svg width="24" height="18" style="flex:none;margin-top:2px" aria-hidden="true"><use href="#yui-fairy"/></svg>
+                  <span id="px-reply">Studio lights are down to 30%, and tonight's shot order is live in Fluctlight.</span>
+                </div>
+
+                <button type="button" class="ptt-bar" id="px-replay">
+                  <span>Hold or click <kbd>`</kbd> to replay live trace</span>
+                  <span style="color:var(--cyan)" id="px-total">202ms TOTAL</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. FLUCTLIGHT — ZOOMABLE WEBGL2 NEURAL SPHERE + NOTE INSPECTOR -->
+      <section id="fluctlight" class="chapter" data-section="fluctlight">
+        <div class="in">
+          <div class="node-mark cyan">04 // FLUCTLIGHT</div>
+          <h2 class="headline">Memory you can <span class="grad-ink">explore.</span></h2>
+          <p class="punch">Plain Markdown notes mapped into a live 3D neural sphere. Drag to orbit, zoom in to surface notes, and click any note or cluster to inspect it.</p>
+        </div>
+
+        <div class="fluct-stage">
+          <div class="fluct-canvas-wrap" id="fluct-wrap">
+            <canvas id="fluct-gl" role="img" aria-label="Interactive 3D Fluctlight neural sphere - drag to orbit, zoom to inspect notes"></canvas>
+            <div class="fl-overlay" id="fl-overlay"></div>
+
+            <!-- Note Inspector Card (opens on click / zoom into a note) -->
+            <div class="fl-inspector" id="fl-inspector" role="dialog" aria-label="Note inspector">
+              <div class="fl-ins-head">
+                <span class="fl-ins-cluster" id="fl-ins-cluster">WORKSHOP · NOTE</span>
+                <button type="button" class="fl-ins-close" id="fl-ins-close">ESC</button>
+              </div>
+              <h4 class="fl-ins-title" id="fl-ins-title">Sourdough Timing</h4>
+              <p class="fl-ins-body" id="fl-ins-body"></p>
+              <div class="fl-ins-links" id="fl-ins-links"></div>
+            </div>
+
+            <div class="fl-hud-top">
+              <div class="fl-hud-brand">
+                <b>FLUCTLIGHT</b>
+                <span>452 NOTES · 1,550 LINKS</span>
+              </div>
+              <div class="fl-agents-bar" role="group" aria-label="Click an agent to fire beams">
+                <button type="button" class="fl-agent-btn" data-ag="0"><i style="background:#F472B6"></i>Sprite</button>
+                <button type="button" class="fl-agent-btn" data-ag="1"><i style="background:#8B74FF"></i>Scout</button>
+                <button type="button" class="fl-agent-btn" data-ag="2"><i style="background:#8FE3B0"></i>Archivist</button>
+                <button type="button" class="fl-agent-btn" data-ag="3"><i style="background:#FF7A90"></i>Cortex</button>
+                <button type="button" class="fl-agent-btn" data-ag="4"><i style="background:#F7D154"></i>Gardener</button>
+              </div>
+            </div>
+
+            <div class="fl-hud-bot">
+              <div class="fl-ctl-group">
+                <div class="fl-ctl-btns">
+                  <button type="button" class="fl-ctl is-sq" id="fl-zoom-in" aria-label="Zoom in">+</button>
+                  <button type="button" class="fl-ctl is-sq" id="fl-zoom-out" aria-label="Zoom out">−</button>
+                  <button type="button" class="fl-ctl" id="fl-reset">Fit All</button>
+                  <button type="button" class="fl-ctl" id="fl-spin">Spin: On</button>
+                  <span class="fl-zoom-readout" id="fl-zoom-val">1.0×</span>
+                </div>
+                <span class="fl-hint">Drag orbit · + / − or double-click to zoom notes · Click note to read</span>
+              </div>
+
+              <div class="fl-feed" role="group" aria-label="Live activity">
+                <div class="fl-feed-head"><span>♦ LIVE ACTIVITY</span><span>WEBGL 2</span></div>
+                <div class="fl-feed-rows" id="fl-feed-rows"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. CARDINAL CORE — CLEAN OPEN EDITORIAL ARCHITECTURE -->
+      <section id="agents" class="chapter" data-section="cardinal-agents">
+        <div class="in">
+          <div class="node-mark cyan">05 // CARDINAL CORE</div>
+          <h2 class="headline">One brain. Swappable models.</h2>
+          <p class="punch">The model sits in a swappable slot; personality, memory, tools, and permissions belong to Cardinal.</p>
+
+          <div class="core-split">
+            <div class="core-emblem" aria-hidden="true">
+              <svg width="184" height="184" viewBox="0 0 184 184" fill="none">
+                <defs>
+                  <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#38d5ea" stop-opacity="0.24"/>
+                    <stop offset="55%" stop-color="#f472b6" stop-opacity="0.09"/>
+                    <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <circle cx="92" cy="92" r="82" fill="url(#core-glow)"/>
+                <g class="spin-cw" style="transform-origin:92px 92px">
+                  <circle cx="92" cy="92" r="84" stroke="rgba(56,213,234,0.48)" stroke-width="1" stroke-dasharray="56 18 22 28 72 22"/>
+                  <polygon points="92,4 96,8 92,12 88,8" fill="#38d5ea"/>
+                </g>
+                <g class="spin-ccw" style="transform-origin:92px 92px">
+                  <circle cx="92" cy="92" r="64" stroke="rgba(244,114,182,0.48)" stroke-width="1" stroke-dasharray="36 18 14 22"/>
+                  <polygon points="156,92 160,96 156,100 152,96" fill="#f472b6"/>
+                </g>
+                <line x1="92" y1="36" x2="92" y2="44" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+                <line x1="92" y1="140" x2="92" y2="148" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+                <line x1="36" y1="92" x2="44" y2="92" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+                <line x1="140" y1="92" x2="148" y2="92" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+                <circle cx="92" cy="92" r="42" fill="rgba(4,9,24,0.90)" stroke="rgba(255,255,255,0.30)" stroke-width="1"/>
+                <text x="92" y="90" text-anchor="middle" fill="#ffffff" font-family="JetBrains Mono,monospace" font-size="9.5" letter-spacing="2.2">CARDINAL</text>
+                <text x="92" y="103" text-anchor="middle" fill="#38d5ea" font-family="JetBrains Mono,monospace" font-size="8" letter-spacing="1.6">CORE</text>
+              </svg>
+            </div>
+
+            <div class="core-rows">
+              <div class="core-row"><span class="n">01</span><strong>Model Failover</strong><span>Ordered fallback per job so rate limits never break context.</span></div>
+              <div class="core-row"><span class="n">02</span><strong>Flexible Security</strong><span>Dial each tool from full autonomy to logged undo or human gate.</span></div>
+              <div class="core-row"><span class="n">03</span><strong>Helper Agents</strong><span>Parallel specialist bots for builds, vault upkeep, and checks.</span></div>
+              <div class="core-row"><span class="n">04</span><strong>Unified Bus</strong><span>Home Assistant, Executor, and every Yui surface stay in lockstep.</span></div>
+            </div>
+          </div>
+
+          <div class="agent-ticker" role="group" aria-label="Live agent states">
+            <span class="led-pill"><canvas class="led-matrix" data-led="think" data-color="#a78bfa"></canvas>THINKING ..</span>
+            <span class="led-pill"><canvas class="led-matrix" data-led="search" data-color="#38d5ea"></canvas>ROUTING ..</span>
+            <span class="led-pill"><canvas class="led-matrix" data-led="build" data-color="#6ee7b7"></canvas>BUILDING ..</span>
+            <span class="led-pill"><canvas class="led-matrix" data-led="voice" data-color="#f472b6"></canvas>SPEAKING ..</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. CONFIGURABLE SECURITY — PERMISSION CLASSES WITH ANIMATED DROPDOWN -->
+      <section id="security" class="chapter chapter--tight" data-section="configurable-security">
+        <div class="in">
+          <div class="node-mark violet">06 // LAYERED SECURITY</div>
+          <h2 class="headline">Your autonomy. <span class="grad-ink">Your boundaries.</span></h2>
+          <p class="punch">
+            Let Yui run completely hands-free on the tools you trust, auto-log reversible edits, or require confirmation on high-stakes actions — tuned per tool, per agent, and per surface.
+          </p>
+
+          <div class="brackets sec-console">
+            <span class="k tl"></span><span class="k tr"></span><span class="k bl"></span><span class="k br"></span>
+
+            <div class="sec-head">
+              <span>PERMISSION POLICY // CARDINAL SECURITY CLASSES</span>
+              <div class="sec-presets" role="group" aria-label="Security presets">
+                <button type="button" class="sec-preset" data-preset="auto">Full Auto</button>
+                <button type="button" class="sec-preset is-on" data-preset="balanced">Balanced</button>
+                <button type="button" class="sec-preset" data-preset="strict">Strict Gate</button>
+              </div>
+            </div>
+
+            <div class="sec-matrix" id="sec-matrix">
+              <div class="sec-row" data-row="0">
+                <div class="sec-tool">home.lights.scene<small>Home Assistant</small></div>
+                <div class="sec-desc">Adjust lighting, climate, and room scenes instantly.</div>
+                <div class="perm-wrap" data-class="autonomous">
+                  <button type="button" class="perm-btn" style="--pc:#38d5ea"><span class="perm-dot"></span><span class="perm-label">AUTONOMOUS</span><span class="perm-chev">▾</span></button>
+                  <div class="perm-menu"></div>
+                </div>
+              </div>
+
+              <div class="sec-row" data-row="1">
+                <div class="sec-tool">fluctlight.write<small>Memory Vault</small></div>
+                <div class="sec-desc">Create and link Markdown notes with instant rollback.</div>
+                <div class="perm-wrap" data-class="undoable">
+                  <button type="button" class="perm-btn" style="--pc:#a78bfa"><span class="perm-dot"></span><span class="perm-label">UNDOABLE</span><span class="perm-chev">▾</span></button>
+                  <div class="perm-menu"></div>
+                </div>
+              </div>
+
+              <div class="sec-row" data-row="2">
+                <div class="sec-tool">executor.calendar<small>Executor Mesh</small></div>
+                <div class="sec-desc">Schedule meetings and move blocks with surface pings.</div>
+                <div class="perm-wrap perm-wrap--up" data-class="notify">
+                  <button type="button" class="perm-btn" style="--pc:#6ee7b7"><span class="perm-dot"></span><span class="perm-label">NOTIFY + RUN</span><span class="perm-chev">▾</span></button>
+                  <div class="perm-menu"></div>
+                </div>
+              </div>
+
+              <div class="sec-row" data-row="3">
+                <div class="sec-tool">executor.mail.send<small>Executor Mesh</small></div>
+                <div class="sec-desc">Send outbound email — autonomous or human-confirmed, your call.</div>
+                <div class="perm-wrap perm-wrap--up is-open" data-class="confirm" id="sec-demo-drop">
+                  <button type="button" class="perm-btn" style="--pc:#f472b6"><span class="perm-dot"></span><span class="perm-label">HUMAN GATE</span><span class="perm-chev">▾</span></button>
+                  <div class="perm-menu"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sec-foot">
+              <span id="sec-live-note">CLICK ANY PERMISSION CLASS TO CUSTOMIZE — ZERO HARDCODED LOCK-IN</span>
+              <span style="color:var(--cyan)">4 PERMISSION CLASSES</span>
+            </div>
+          </div>
+
+          <div class="safety-pills">
+            <span class="micro-tag">PER-TOOL PERMISSION CLASSES</span>
+            <span class="micro-tag">PROMPT-INJECTION SCREENING</span>
+            <span class="micro-tag">INDEPENDENT HEALTH GUARDIAN</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07. HOME ASSISTANT, AUGMA & EXECUTOR — REAL TELEMETRY & INTEGRATIONS -->
+      <section id="integrations" class="chapter chapter--tight" data-section="integrations">
+        <div class="in">
+          <div class="node-mark cyan">07 // HOME ASSISTANT · AUGMA · EXECUTOR</div>
+          <h2 class="headline">Your whole stack, <span class="grad-mint">under one roof.</span></h2>
+          <p class="punch">
+            Physical smart-home speed via Home Assistant and Augma surfaces, paired with full digital tool access — email, calendar, docs, and workflows — through Executor.
+          </p>
+
+          <div class="stat-strip" role="group" aria-label="System performance and integration metrics">
+            <div class="stat-cell">
+              <div class="stat-label">LIGHTING &amp; SCENES</div>
+              <div class="stat-num">&lt; 40ms</div>
+              <div class="stat-sub">Average smart-home response through Home Assistant</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-label">EXECUTOR TOOLS</div>
+              <div class="stat-num">100+</div>
+              <div class="stat-sub">Email, calendar, docs, repos, media &amp; custom actions</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-label">SYNCED SURFACES</div>
+              <div class="stat-num">6+</div>
+              <div class="stat-sub">Augma displays, desktop, watch, phone, speaker &amp; TV</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-label">MODEL ROUTING</div>
+              <div class="stat-num">0 Drop</div>
+              <div class="stat-sub">Automatic provider failover with persistent memory</div>
+            </div>
+          </div>
+
+          <div class="bridge-grid">
+            <div class="bridge-card">
+              <div class="bridge-head">
+                <strong>Home Assistant + Augma</strong>
+                <span>&lt; 40ms AVG</span>
+              </div>
+              <p class="bridge-desc">
+                Direct smart-home integration for lights, scenes, climate, and presence sensors — paired with room-scoped Augma displays that stay private by default.
+              </p>
+              <div class="bridge-tags">
+                <span class="bridge-tag">Lights &amp; Scenes</span>
+                <span class="bridge-tag">Climate</span>
+                <span class="bridge-tag">Presence Sensors</span>
+                <span class="bridge-tag">Room-Scoped Augma</span>
+              </div>
+            </div>
+
+            <div class="bridge-card">
+              <div class="bridge-head">
+                <strong>Executor Tool Mesh</strong>
+                <span>UNIFIED TOOLS</span>
+              </div>
+              <p class="bridge-desc">
+                One clean bridge giving Yui and helper agents structured access to your digital world — all governed by the exact permission classes you set above.
+              </p>
+              <div class="bridge-tags">
+                <span class="bridge-tag">Email &amp; Drafts</span>
+                <span class="bridge-tag">Calendar</span>
+                <span class="bridge-tag">Docs &amp; Notes</span>
+                <span class="bridge-tag">Git &amp; Webhooks</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08. CLOSING — BUILT BY CARSONJF -> X LINK -> CREDITS BUTTON BELOW -->
+      <footer class="chapter chapter--close">
+        <div class="close-inner">
+          <svg class="close-rings" style="position:absolute;top:-54px;left:50%;transform:translateX(-50%);width:360px;height:360px;pointer-events:none;opacity:0.34" viewBox="0 0 360 360" fill="none" aria-hidden="true">
+            <circle cx="180" cy="180" r="168" stroke="rgba(255,255,255,0.34)" stroke-width="0.9" stroke-dasharray="90 28 24 38"/>
+            <circle cx="180" cy="180" r="128" stroke="rgba(244,114,182,0.42)" stroke-width="0.9" stroke-dasharray="48 24"/>
+          </svg>
+
+          <svg class="close-dragon" aria-hidden="true"><use href="#cardinal-dragon"/></svg>
+          <h2 class="headline" style="margin:0;font-size:clamp(22px,4vw,32px)">Built by <span class="grad-ink">CarsonJF</span></h2>
+          <p class="punch" style="text-align:center">Follow the build or reach out directly on X.</p>
+
+          <a class="x-cta" href="https://x.com/SirCarsonJF" target="_blank" rel="noopener noreferrer">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+            @SirCarsonJF on X →
+          </a>
+
+          <a class="credits-cta" href="credits.html">
+            Open Source &amp; Design Credits →
+          </a>
+
+          <div class="foot-rule"><span>carsonjf.io/cardinal</span></div>
+        </div>
+      </footer>
+    </main>
+  </div>
+</div>
+
+<script>
+(function () {
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* =========================================================================
+     1. CRISP INTEGER-PIXEL BAYER 4x4 ORDERED-DITHER CLOUDS
+        Exact 2px integer cells + asymmetric organic pools = tactile dither
+        with ZERO vertical crease and ZERO harsh section seams!
+     ========================================================================= */
+  (function initBayerClouds() {
+    var stage = document.getElementById('stage');
+    var canvas = document.getElementById('bayer-field');
+    if (!stage || !canvas) return;
+
+    var B4 = [
+      [ 0,  8,  2, 10],
+      [12,  4, 14,  6],
+      [ 3, 11,  1,  9],
+      [15,  7, 13,  5]
+    ];
+
+    // Asymmetric atmospheric dither pools weaving softly along the scroll
+    var pools = [
+      { x: 0.14, y: 0.04, rx: 0.56, ry: 0.09, c: [56, 213, 234],  a: 0.42 },
+      { x: 0.88, y: 0.11, rx: 0.46, ry: 0.09, c: [244, 114, 182], a: 0.34 },
+      { x: 0.82, y: 0.23, rx: 0.52, ry: 0.10, c: [244, 114, 182], a: 0.40 },
+      { x: 0.16, y: 0.36, rx: 0.48, ry: 0.09, c: [59, 108, 245],  a: 0.36 },
+      { x: 0.86, y: 0.58, rx: 0.46, ry: 0.09, c: [56, 213, 234],  a: 0.34 },
+      { x: 0.18, y: 0.72, rx: 0.50, ry: 0.10, c: [167, 139, 250], a: 0.38 },
+      { x: 0.84, y: 0.85, rx: 0.48, ry: 0.09, c: [56, 213, 234],  a: 0.32 },
+      { x: 0.44, y: 0.97, rx: 0.58, ry: 0.08, c: [244, 114, 182], a: 0.38 }
+    ];
+
+    function paint() {
+      var W = Math.max(320, Math.round(stage.clientWidth));
+      var H = Math.max(800, Math.round(stage.scrollHeight));
+      var cell = 2; // Strictly integer 2px CSS cells -> zero fractional aliasing / zero crease!
+      var cw = Math.ceil(W / cell);
+      var ch = Math.ceil(H / cell);
+      canvas.width = cw;
+      canvas.height = ch;
+
+      var ctx = canvas.getContext('2d');
+      var img = ctx.createImageData(cw, ch);
+      var d = img.data;
+
+      for (var y = 0; y < ch; y++) {
+        var ny = y / ch;
+        // Skip the solid black Fluctlight band cleanly so the WebGL2 sphere stays razor-dark
+        var brow = B4[y & 3];
+        var wave = Math.sin(ny * 26.0) * 0.06;
+        for (var x = 0; x < cw; x++) {
+          var nx = x / cw;
+          var r = 0, g = 0, b = 0, energy = 0;
+          for (var k = 0; k < pools.length; k++) {
+            var p = pools[k];
+            var dx = (nx - (p.x + wave)) / p.rx;
+            var dy = (ny - p.y) / p.ry;
+            var dist2 = dx * dx + dy * dy;
+            if (dist2 < 1.35) {
+              var w = Math.exp(-dist2 * 2.15) * p.a;
+              r += p.c[0] * w; g += p.c[1] * w; b += p.c[2] * w;
+              energy += w;
+            }
+          }
+          if (energy > 0.03) {
+            var thr = (brow[x & 3] + 0.5) / 16.0;
+            // Ordered Bayer stipple only fires where local glow exceeds threshold
+            var level = Math.min(1, energy * 1.45);
+            if (level > thr * 0.92) {
+              var idx = (y * cw + x) * 4;
+              var inv = 1 / energy;
+              d[idx]     = Math.min(255, r * inv);
+              d[idx + 1] = Math.min(255, g * inv);
+              d[idx + 2] = Math.min(255, b * inv);
+              d[idx + 3] = Math.min(148, Math.round(level * 135));
+            }
+          }
+        }
+      }
+      ctx.putImageData(img, 0, 0);
+    }
+
+    paint();
+    var rt = 0;
+    window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(paint, 180); });
+  })();
+
+  /* =========================================================================
+     2. "YUI ON EVERYTHING" — REAL BLENDER 5.2 CYCLES 60FPS DEVICE TURNTABLE
+        The 12.0s / 720x720 seamless loop holds six devices at 2.0s each.
+        Pills seek straight into each device's hero drift, and playback drives
+        the active pill + caption back the other way.
+     ========================================================================= */
+  (function initCyclesDeviceTurntable() {
+    var video = document.getElementById('device-3d-video');
+    var pills = Array.prototype.slice.call(document.querySelectorAll('.dev-pill'));
+    var cap = document.getElementById('dev-caption');
+    if (!video || !pills.length) return;
+
+    var SEGMENT = 2.0;   // 12.0s loop / 6 devices
+    var SWEET = 0.65;    // lands mid-drift, never on a cut
+    var captions = [
+      'ECHO SPOT // ROUND OLED · AMBIENT WAKE',
+      'SMARTWATCH // TITANIUM CASE · QUICK VOICE',
+      'LAPTOP // MACHINED CLAMSHELL · PIXIE HARNESS',
+      'PHONE // EDGE-TO-EDGE OLED · VOICE SUMMON',
+      'DESKTOP // STUDIO DISPLAY · FULL TOOL TRACES',
+      'LIVING ROOM TV // 4K OLED · AMBIENT STAGE'
+    ];
+    var lastIdx = -1;
+
+    function setActive(idx) {
+      if (idx === lastIdx) return;
+      lastIdx = idx;
+      pills.forEach(function (p, i) {
+        p.classList.toggle('is-active', i === idx);
+        p.setAttribute('aria-pressed', i === idx ? 'true' : 'false');
+      });
+      if (cap) cap.textContent = captions[idx];
+    }
+
+    function indexAt(t) {
+      var loop = (isFinite(video.duration) && video.duration > 1) ? video.duration : 12;
+      var pos = ((t % loop) + loop) % loop;
+      var idx = Math.floor(pos / SEGMENT);
+      return Math.max(0, Math.min(pills.length - 1, idx));
+    }
+
+    function seekTo(idx) {
+      var target = idx * SEGMENT + SWEET;
+      if (isFinite(video.duration) && target > video.duration - 0.15) {
+        target = Math.max(0, video.duration - 0.45);
+      }
+      try { video.currentTime = target; } catch (e) { /* poster frame fallback */ }
+      setActive(idx);
+    }
+
+    pills.forEach(function (p) {
+      p.addEventListener('click', function () {
+        var idx = parseInt(p.getAttribute('data-dev'), 10) || 0;
+        seekTo(idx);
+        if (reduced) { video.pause(); return; }
+        var pr = video.play();
+        if (pr && pr.catch) pr.catch(function () {});
+      });
+    });
+
+    function syncFromVideo() { setActive(indexAt(video.currentTime)); }
+    video.addEventListener('timeupdate', syncFromVideo);
+    video.addEventListener('seeked', syncFromVideo);
+
+    if (reduced) {
+      // Honour reduced motion: hold a still frame, keep seeking on click.
+      video.pause();
+      video.removeAttribute('autoplay');
+      video.addEventListener('loadeddata', function () { seekTo(0); });
+      setActive(0);
+    } else {
+      // Some browsers block programmatic autoplay until metadata arrives.
+      video.addEventListener('loadedmetadata', function () {
+        if (video.paused) { var pr = video.play(); if (pr && pr.catch) pr.catch(function () {}); }
+      });
+      (function rafSync() { syncFromVideo(); requestAnimationFrame(rafSync); })();
+    }
+  })();
+
+  /* =========================================================================
+     3. PIXIE HARNESS — INTERACTIVE LIVE VOICE -> TOOL PIPELINE
+     ========================================================================= */
+  (function initPixiePipeline() {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.px-tab'));
+    var promptEl = document.getElementById('px-prompt');
+    var traceEl = document.getElementById('px-trace');
+    var replyEl = document.getElementById('px-reply');
+    var totalEl = document.getElementById('px-total');
+    var topEl = document.getElementById('px-status-top');
+    var phases = Array.prototype.slice.call(document.querySelectorAll('#px-phases .px-ph'));
+    var replayBtn = document.getElementById('px-replay');
+    if (!traceEl) return;
+
+    var flows = [
+      {
+        prompt: '"Dim the studio lights to 30% and save tonight\'s shot order to Fluctlight."',
+        steps: [
+          { tool: 'HOME.LIGHTS.SET', arg: 'studio → 30% · warm 2800K', ms: '36ms', pct: 28 },
+          { tool: 'FLUCTLIGHT.WRITE', arg: 'shot-order.md · linked 3 notes', ms: '164ms', pct: 86 }
+        ],
+        reply: 'Studio lights are down to 30%, and tonight\'s shot order is live in Fluctlight.',
+        total: '200ms TOTAL'
+      },
+      {
+        prompt: '"Summarize unread priority emails and block 2 hours tomorrow for deep work."',
+        steps: [
+          { tool: 'EXECUTOR.MAIL.READ', arg: 'inbox · 3 priority threads', ms: '142ms', pct: 52 },
+          { tool: 'EXECUTOR.CALENDAR', arg: 'hold 10:00–12:00 · Deep Work', ms: '118ms', pct: 78 }
+        ],
+        reply: 'You have 3 priority threads — two quick replies and one review. Tomorrow 10–12 is blocked.',
+        total: '260ms TOTAL'
+      },
+      {
+        prompt: '"Switch to evening mode and check if any smart home alerts need attention."',
+        steps: [
+          { tool: 'HOME.SCENE.APPLY', arg: 'evening-ambient · 8 entities', ms: '38ms', pct: 32 },
+          { tool: 'HOME.SENSORS.CHECK', arg: 'doors locked · climate 71°F', ms: '29ms', pct: 24 }
+        ],
+        reply: 'Evening scene is active across 8 lights. All sensors are clear and climate is holding at 71°F.',
+        total: '67ms TOTAL'
+      }
+    ];
+
+    var activeFlow = 0, timers = [];
+
+    function setPhase(stageIdx) {
+      var names = ['STAGE 1/4 · CAPTURING VOICE', 'STAGE 2/4 · PLANNING TOOLS', 'STAGE 3/4 · RUNNING TOOLS', 'STAGE 4/4 · SPOKEN REPLY'];
+      if (topEl) topEl.textContent = names[stageIdx] || names[3];
+      phases.forEach(function (el, i) {
+        el.classList.toggle('is-done', i < stageIdx);
+        el.classList.toggle('is-now', i === stageIdx);
+      });
+    }
+
+    function renderFlow(idx, animate) {
+      timers.forEach(clearTimeout); timers = [];
+      activeFlow = idx;
+      var f = flows[idx];
+      tabs.forEach(function (t, i) { t.classList.toggle('is-on', i === idx); });
+      promptEl.textContent = f.prompt;
+      totalEl.textContent = f.total;
+
+      traceEl.innerHTML = f.steps.map(function (st, si) {
+        return '<div class="px-step" data-si="' + si + '">' +
+          '<span class="st-ic">✓</span>' +
+          '<span class="st-tool">' + st.tool + '</span>' +
+          '<span class="st-arg">' + st.arg + '</span>' +
+          '<span class="st-ms">' + st.ms + '</span>' +
+          '<span class="px-step-bar"><i style="width:' + (animate ? '0%' : st.pct + '%') + '"></i></span>' +
+        '</div>';
+      }).join('');
+
+      if (!animate || reduced) {
+        replyEl.textContent = f.reply;
+        setPhase(3);
+        return;
+      }
+
+      replyEl.textContent = 'Listening & tracing…';
+      setPhase(0);
+      timers.push(setTimeout(function () { setPhase(1); }, 320));
+      timers.push(setTimeout(function () {
+        setPhase(2);
+        var bars = traceEl.querySelectorAll('.px-step-bar > i');
+        f.steps.forEach(function (st, si) {
+          timers.push(setTimeout(function () {
+            if (bars[si]) bars[si].style.width = st.pct + '%';
+          }, si * 240));
+        });
+      }, 680));
+      timers.push(setTimeout(function () {
+        setPhase(3);
+        replyEl.textContent = f.reply;
+      }, 1350));
+    }
+
+    renderFlow(0, false);
+    tabs.forEach(function (t) {
+      t.addEventListener('click', function () { renderFlow(parseInt(t.getAttribute('data-px'), 10), true); });
+    });
+    if (replayBtn) {
+      replayBtn.addEventListener('click', function () { renderFlow(activeFlow, true); });
+      replayBtn.addEventListener('pointerdown', function () { replayBtn.classList.add('is-held'); });
+      ['pointerup', 'pointerleave'].forEach(function (ev) {
+        replayBtn.addEventListener(ev, function () { replayBtn.classList.remove('is-held'); });
+      });
+    }
+  })();
+
+  /* =========================================================================
+     4. FLUCTLIGHT — ZOOMABLE WEBGL2 SPHERE + NOTE INSPECTOR
+     ========================================================================= */
+  (function initRealFluctlight() {
+    var wrap = document.getElementById('fluct-wrap');
+    var canvas = document.getElementById('fluct-gl');
+    var overlay = document.getElementById('fl-overlay');
+    var feedEl = document.getElementById('fl-feed-rows');
+    var btnSpin = document.getElementById('fl-spin');
+    var btnReset = document.getElementById('fl-reset');
+    var btnZIn = document.getElementById('fl-zoom-in');
+    var btnZOut = document.getElementById('fl-zoom-out');
+    var zoomValEl = document.getElementById('fl-zoom-val');
+    var insEl = document.getElementById('fl-inspector');
+    var insCl = document.getElementById('fl-ins-cluster');
+    var insTi = document.getElementById('fl-ins-title');
+    var insBo = document.getElementById('fl-ins-body');
+    var insLi = document.getElementById('fl-ins-links');
+    var insClose = document.getElementById('fl-ins-close');
+    if (!wrap || !canvas) return;
+
+    var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
+    var lerp = function (a, b, t) { return a + (b - a) * t; };
+    var mixRgb = function (a, b, t) { return [lerp(a[0], b[0], t), lerp(a[1], b[1], t), lerp(a[2], b[2], t)]; };
+    var s = 918273;
+    function rnd() { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }
+
+    var PROJECT = '#version 300 es\nprecision highp float;\nuniform vec2 uRes;\nuniform float uDpr;\nvec4 clip(vec2 s){return vec4(s.x/uRes.x*2.0-1.0,1.0-s.y/uRes.y*2.0,0.0,1.0);}\n';
+    var LINE_VS = PROJECT +
+      'layout(location=0) in vec2 corner;layout(location=1) in vec2 a;layout(location=2) in vec2 b;layout(location=3) in vec4 ca;layout(location=4) in vec4 cb;layout(location=5) in float width;layout(location=6) in float soft;\n' +
+      'out vec4 vColor;out float vAcross;out float vHalf;out float vSoft;\n' +
+      'void main(){vec2 along=b-a;vec2 normal=vec2(-along.y,along.x)/max(length(along),1e-4);float reach=width*0.5+1.0/uDpr;gl_Position=clip(mix(a,b,corner.x)+normal*corner.y*reach);vColor=mix(ca,cb,corner.x);vAcross=corner.y*reach*uDpr;vHalf=width*uDpr*0.5;vSoft=soft;}';
+    var LINE_FS = '#version 300 es\nprecision highp float;\nin vec4 vColor;in float vAcross;in float vHalf;in float vSoft;out vec4 color;\n' +
+      'void main(){float a;if(vSoft>0.5){float t=vAcross/max(vHalf,0.5);a=max(exp(-t*t*3.2)-0.04,0.0);}else a=clamp(min(vHalf+0.5-abs(vAcross),vHalf*2.0),0.0,1.0);a*=vColor.a;color=vec4(vColor.rgb*a,a);}';
+    var DOT_VS = PROJECT +
+      'layout(location=0) in vec2 corner;layout(location=1) in vec2 p;layout(location=2) in vec4 tint;layout(location=3) in float radius;layout(location=4) in float kind;\n' +
+      'out vec4 vColor;out vec2 vAt;out float vRadius;out float vKind;\n' +
+      'void main(){float reach=radius+2.0/uDpr;gl_Position=clip(p+corner*reach);vColor=tint;vAt=corner*reach*uDpr;vRadius=radius*uDpr;vKind=kind;}';
+    var DOT_FS = '#version 300 es\nprecision highp float;\nuniform float uDpr;in vec4 vColor;in vec2 vAt;in float vRadius;in float vKind;out vec4 color;\n' +
+      'void main(){float d=length(vAt);float t=d/max(vRadius,0.5);float a;if(vKind>3.5)a=t<0.9?pow(t/0.9,7.0):pow(clamp((1.0-t)/0.1,0.0,1.0),1.6);else if(vKind>2.5)a=max(exp(-t*t*4.0)-0.0183,0.0);else if(vKind>1.5)a=clamp(uDpr*0.6+0.5-abs(d-vRadius),0.0,1.0);else if(vKind>0.5)a=pow(clamp(1.0-t,0.0,1.0),1.7);else a=clamp(vRadius+0.5-d,0.0,1.0);a*=vColor.a;color=vec4(vColor.rgb*a,a);}';
+    var QUAD_VS = '#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);vUv=p;gl_Position=vec4(p*2.0-1.0,0.0,1.0);}';
+    var BLUR_FS = '#version 300 es\nprecision highp float;uniform sampler2D uImage;uniform vec2 uStep;in vec2 vUv;out vec4 color;\n' +
+      'void main(){vec3 sum=texture(uImage,vUv).rgb*0.227;sum+=(texture(uImage,vUv+uStep*1.385).rgb+texture(uImage,vUv-uStep*1.385).rgb)*0.316;sum+=(texture(uImage,vUv+uStep*3.231).rgb+texture(uImage,vUv-uStep*3.231).rgb)*0.0703;color=vec4(sum,1.0);}';
+    var JOIN_FS = '#version 300 es\nprecision highp float;uniform sampler2D uScene;uniform sampler2D uNear;uniform sampler2D uFar;in vec2 vUv;out vec4 color;\n' +
+      'void main(){vec3 scene=texture(uScene,vUv).rgb;vec3 bloom=texture(uNear,vUv).rgb*0.72+texture(uFar,vUv).rgb*0.76;vec3 raw=scene+bloom;vec3 mapped=1.0-exp(-raw*1.22);color=vec4(clamp(mapped,0.0,1.0),1.0);}';
+
+    function Shapes(add) { this.add = !!add; this.lineData = []; this.dotData = []; }
+    Shapes.prototype.clear = function () { this.lineData.length = 0; this.dotData.length = 0; };
+    Shapes.prototype.line = function (a, b, c, aa, ab, w, soft) {
+      this.lineData.push(a.x, a.y, b.x, b.y, c[0]/255, c[1]/255, c[2]/255, aa, c[0]/255, c[1]/255, c[2]/255, ab, w, soft || 0);
+    };
+    Shapes.prototype.dot = function (p, c, a, r, kind) {
+      this.dotData.push(p.x, p.y, c[0]/255, c[1]/255, c[2]/255, a, r, kind || 0);
+    };
+
+    var gl = canvas.getContext('webgl2', { alpha: false, antialias: false, preserveDrawingBuffer: true });
+    if (!gl) return;
+
+    function makeProgram(vs, fs, uniforms) {
+      var p = gl.createProgram();
+      [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]].forEach(function (pair) {
+        var sh = gl.createShader(pair[0]); gl.shaderSource(sh, pair[1]); gl.compileShader(sh); gl.attachShader(p, sh);
+      });
+      gl.linkProgram(p);
+      var u = {}; uniforms.forEach(function (n) { u[n] = gl.getUniformLocation(p, n); });
+      return { program: p, u: u };
+    }
+    function makePart(prog, corners, sizes, floats) {
+      var vao = gl.createVertexArray(); gl.bindVertexArray(vao);
+      var cb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, cb);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(corners), gl.STATIC_DRAW);
+      gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+      var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+      var off = 0;
+      sizes.forEach(function (sz, i) {
+        gl.enableVertexAttribArray(i + 1);
+        gl.vertexAttribPointer(i + 1, sz, gl.FLOAT, false, floats * 4, off * 4);
+        gl.vertexAttribDivisor(i + 1, 1); off += sz;
+      });
+      gl.bindVertexArray(null);
+      return { program: prog.program, u: prog.u, vao: vao, buffer: buf, floats: floats };
+    }
+
+    var linesPart = makePart(makeProgram(LINE_VS, LINE_FS, ['uRes', 'uDpr']), [0,-1,1,-1,0,1,1,1], [2,2,4,4,1,1], 14);
+    var dotsPart  = makePart(makeProgram(DOT_VS, DOT_FS, ['uRes', 'uDpr']), [-1,-1,1,-1,-1,1,1,1], [2,4,1,1], 8);
+    var blurProg  = makeProgram(QUAD_VS, BLUR_FS, ['uImage', 'uStep']);
+    var joinProg  = makeProgram(QUAD_VS, JOIN_FS, ['uScene', 'uNear', 'uFar']);
+    var emptyVao  = gl.createVertexArray();
+    gl.disable(gl.DEPTH_TEST);
+
+    var W = 1, H = 1, dpr = 1, targets = null;
+    function makeTarget(tw, th) {
+      var tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex);
+      gl.texStorage2D(gl.TEXTURE_2D, 1, gl.RGBA8, tw, th);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      var fb = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, fb);
+      gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
+      return { tex: tex, fb: fb, w: tw, h: th, ok: gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE };
+    }
+    function resizeGL() {
+      var r = wrap.getBoundingClientRect();
+      W = Math.max(300, Math.round(r.width)); H = Math.max(300, Math.round(r.height));
+      dpr = Math.min(2, window.devicePixelRatio || 1);
+      canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+      var cw = canvas.width, ch = canvas.height;
+      targets = {
+        scene: makeTarget(cw, ch),
+        half: makeTarget(Math.max(1, cw >> 1), Math.max(1, ch >> 1)),
+        near: makeTarget(Math.max(1, cw >> 2), Math.max(1, ch >> 2)),
+        nearSwap: makeTarget(Math.max(1, cw >> 2), Math.max(1, ch >> 2)),
+        far: makeTarget(Math.max(1, Math.round(cw / 10)), Math.max(1, Math.round(ch / 10))),
+        farSwap: makeTarget(Math.max(1, Math.round(cw / 10)), Math.max(1, Math.round(ch / 10)))
+      };
+    }
+    resizeGL();
+
+    function pass(prog, to, texMap, step) {
+      gl.bindFramebuffer(gl.FRAMEBUFFER, to ? to.fb : null);
+      gl.viewport(0, 0, to ? to.w : canvas.width, to ? to.h : canvas.height);
+      gl.useProgram(prog.program);
+      Object.keys(texMap).forEach(function (name, i) {
+        gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, texMap[name].tex); gl.uniform1i(prog.u[name], i);
+      });
+      if (step) gl.uniform2f(prog.u.uStep, step[0], step[1]);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+    }
+    function renderLayers(layers) {
+      var glow = targets && targets.scene.ok && targets.far.ok;
+      gl.bindFramebuffer(gl.FRAMEBUFFER, glow ? targets.scene.fb : null);
+      gl.viewport(0, 0, canvas.width, canvas.height);
+      gl.clearColor(0, 0, 0, 1); gl.clear(gl.COLOR_BUFFER_BIT); gl.enable(gl.BLEND);
+      for (var li = 0; li < layers.length; li++) {
+        var lay = layers[li];
+        gl.blendFunc(gl.ONE, lay.add ? gl.ONE : gl.ONE_MINUS_SRC_ALPHA);
+        [[linesPart, lay.lineData], [dotsPart, lay.dotData]].forEach(function (pair) {
+          var part = pair[0], arr = pair[1]; if (!arr.length) return;
+          gl.useProgram(part.program);
+          gl.uniform2f(part.u.uRes, W, H); gl.uniform1f(part.u.uDpr, dpr);
+          gl.bindBuffer(gl.ARRAY_BUFFER, part.buffer);
+          gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(arr), gl.STREAM_DRAW);
+          gl.bindVertexArray(part.vao);
+          gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, arr.length / part.floats);
+        });
+      }
+      gl.bindVertexArray(null);
+      if (!glow) return;
+      gl.disable(gl.BLEND); gl.bindVertexArray(emptyVao);
+      pass(blurProg, targets.half, { uImage: targets.scene }, [0, 0]);
+      pass(blurProg, targets.near, { uImage: targets.half }, [0, 0]);
+      pass(blurProg, targets.nearSwap, { uImage: targets.near }, [1 / targets.near.w, 0]);
+      pass(blurProg, targets.near, { uImage: targets.nearSwap }, [0, 1 / targets.near.h]);
+      pass(blurProg, targets.far, { uImage: targets.near }, [0, 0]);
+      pass(blurProg, targets.farSwap, { uImage: targets.far }, [1 / targets.far.w, 0]);
+      pass(blurProg, targets.far, { uImage: targets.farSwap }, [0, 1 / targets.far.h]);
+      pass(joinProg, null, { uScene: targets.scene, uNear: targets.near, uFar: targets.far });
+      gl.bindVertexArray(null); gl.activeTexture(gl.TEXTURE0);
+    }
+
+    var PEARL = [242, 248, 255], ICE = [150, 192, 255], PALE = [214, 232, 255], WHITE = [255, 255, 255];
+    var LOBES = [
+      [112, 178, 255], [186, 140, 255], [96, 224, 246], [156, 168, 255],
+      [126, 230, 210], [238, 152, 206], [168, 208, 255], [248, 212, 118],
+      [204, 154, 255], [108, 204, 250], [242, 170, 224], [156, 224, 255]
+    ];
+
+    var noteCopy = {
+      'Loam Sampling': 'Balanced silt/sand ratio after spring rain. Pair with compost tea before seeding beds.',
+      'Biochar Sampling': 'Pre-charged oak char at 8% by volume holds moisture across dry weeks.',
+      'Field Notes': 'Daily markdown scratchpad synced across surfaces — tagged automatically by Gardener.',
+      'Meteor Showers': 'Clear dark-sky windows and wide-lens exposure notes for Perseids & Geminids.',
+      'River Path Survey': 'Elevation checkpoints and shade waypoints mapped along the east bend.',
+      'Workshop Overview': 'Active bench projects, tool maintenance cadence, and lumber offcut inventory.',
+      'Lichen Identification': 'Crustose vs. foliose bark specimens photographed after coastal fog.',
+      'Bracket Fungi': 'Polypore spore prints logged by host tree species and seasonal flush.',
+      'Tide Clock': 'Lunar cycle gear ratio sketch — 12h 25m 14s stepper calibration notes.',
+      'Bowline': 'Non-slipping loop knot — quick tie under tension and easy break after load.',
+      'Chisels Guide': '25° primary bevel with 30° micro-bevel honed on 8000-grit waterstone.',
+      'Kinetic Sculpture': 'Counter-weighted brass pendulum linkage tested at 14 RPM silent drive.',
+      'Diffusers Comparison': 'QRD 7-well maple panel vs. broadband mineral wool behind studio monitors.',
+      'Sourdough Timing': '78% hydration bulk ferment: 4h 30m at 74°F, cold retard 14h before bake.',
+      'Numerals History': 'Evolution of tabular lining vs. old-style figures for telemetry HUD legibility.',
+      'Herb Harvest': 'Cut rosemary and thyme above the second node mid-morning for peak oils.',
+      'Tomato Seeds': 'Fermented 48h, rinsed clean, dried on parchment and labeled by heirloom year.'
+    };
+
+    var clusterDefs = [
+      { name: 'SOIL · 24',         pos: [ 0.16, -0.84,  0.22], notes: ['Loam Sampling', 'Biochar Sampling'] },
+      { name: 'DRAFT · 23',        pos: [-0.52, -0.68,  0.22], notes: ['Field Notes'] },
+      { name: 'ASTRONOMY · 27',    pos: [-0.66, -0.46,  0.24], notes: ['Meteor Showers'] },
+      { name: 'TRAIL ATLAS · 29',  pos: [-0.68, -0.26,  0.34], notes: ['River Path Survey'] },
+      { name: 'JOURNAL · 30',      pos: [ 0.62, -0.44,  0.26], notes: ['Workshop Overview'] },
+      { name: 'MYCOLOGY · 24',     pos: [ 0.72, -0.14,  0.30], notes: ['Lichen Identification', 'Bracket Fungi'] },
+      { name: 'TIDE CLOCK · 29',   pos: [ 0.62,  0.14,  0.42], notes: ['Tide Clock'] },
+      { name: 'IDEAS · 26',        pos: [-0.66,  0.34,  0.28], notes: ['Bowline'] },
+      { name: 'WORKSHOP · 22',     pos: [-0.58,  0.54,  0.32], notes: ['Chisels Guide', 'Kinetic Sculpture'] },
+      { name: 'ACOUSTICS · 29',    pos: [-0.46,  0.70,  0.22], notes: ['Diffusers Comparison'] },
+      { name: 'TYPOGRAPHY · 28',   pos: [-0.10,  0.66,  0.44], notes: ['Sourdough Timing', 'Numerals History'] },
+      { name: 'REFERENCE · 23',    pos: [ 0.44,  0.62,  0.32], notes: ['Herb Harvest', 'Tomato Seeds'] }
+    ];
+
+    var WORLD_R = 264;
+    var nodes = [];
+    for (var nIdx = 0; nIdx < 452; nIdx++) {
+      var ci = nIdx % clusterDefs.length;
+      var cl = clusterDefs[ci];
+      var sub = Math.floor(nIdx / clusterDefs.length);
+      var isHub = sub < cl.notes.length;
+      var pull = isHub ? (0.48 + rnd() * 0.34) : (0.30 + Math.pow(rnd(), 0.58) * 0.66);
+      var spread = isHub ? 0.14 : 0.36;
+      var x = (cl.pos[0] * pull + (rnd() - 0.5) * spread * 2) * WORLD_R;
+      var y = (cl.pos[1] * pull + (rnd() - 0.5) * spread * 2) * WORLD_R;
+      var z = (cl.pos[2] * pull + (rnd() - 0.5) * spread * 2) * WORLD_R;
+      var len = Math.hypot(x, y, z);
+      if (len > WORLD_R * 0.95) { var f = (WORLD_R * 0.95) / len; x *= f; y *= f; z *= f; }
+      var col = mixRgb(LOBES[ci], PEARL, isHub ? 0.45 : rnd() * 0.32);
+      nodes.push({ id: nIdx, x: x, y: y, z: z, cluster: ci, color: col, label: isHub ? cl.notes[sub] : null, hub: isHub });
+    }
+
+    var edges = [];
+    for (var i = 0; i < nodes.length; i++) {
+      var a = nodes[i], links = 0;
+      for (var j = i + 1; j < nodes.length && links < 9; j++) {
+        var b = nodes[j], d = Math.hypot(a.x - b.x, a.y - b.y, a.z - b.z);
+        var same = a.cluster === b.cluster;
+        if ((same && d < 138 && rnd() < 0.36) || (!same && d < 126 && rnd() < 0.068)) {
+          edges.push([i, j, same ? 0.22 : 0.11]);
+          links++;
+          if (edges.length >= 1550) break;
+        }
+      }
+      if (edges.length >= 1550) break;
+    }
+
+    var motes = [];
+    for (var mi = 0; mi < 860; mi++) {
+      var up = rnd() * 2 - 1, turn = rnd() * Math.PI * 2, flat = Math.sqrt(1 - up * up);
+      var far = WORLD_R * (1.28 + 1.3 * Math.pow(rnd(), 0.62));
+      motes.push({
+        x: far * flat * Math.cos(turn), y: far * up, z: far * flat * Math.sin(turn),
+        size: 0.4 + rnd() * 0.55, glow: 0.06 + rnd() * 0.13,
+        speed: 0.3 + rnd() * 0.9, turn: rnd() * Math.PI * 2,
+        tint: rnd() < 0.18 ? [186, 170, 255] : (rnd() < 0.5 ? PALE : ICE)
+      });
+    }
+
+    function makeLoop(fn, steps) {
+      var arr = []; for (var k = 0; k <= steps; k++) arr.push(fn((k / steps) * Math.PI * 2)); return arr;
+    }
+    var rHug = WORLD_R * 1.05, rings = [];
+    [-0.7, 0, 0.7].forEach(function (lat) {
+      rings.push({ strength: lat ? 0.7 : 1, points: makeLoop(function (a) { return [rHug * Math.cos(lat) * Math.cos(a), rHug * Math.sin(lat), rHug * Math.cos(lat) * Math.sin(a)]; }, 72) });
+    });
+    [0, 1, 2].forEach(function (k) {
+      var lon = (k * Math.PI) / 3;
+      rings.push({ strength: 0.6, points: makeLoop(function (a) { return [rHug * Math.cos(a) * Math.cos(lon), rHug * Math.sin(a), rHug * Math.cos(a) * Math.sin(lon)]; }, 72) });
+    });
+    rings.push({ strength: 1.1, dashed: true, points: makeLoop(function (a) { var o = rHug * 1.09, x = o * Math.cos(a), z = o * Math.sin(a); return [x, z * 0.42, z * 0.91]; }, 120) });
+
+    var agents = [
+      { id: 'sprite',    name: 'SPRITE',    kind: 'COMPANION', hex: '#F472B6', rgb: [244,114,182], ang: -0.58, yOff: -0.22, pref: 5, sym: '#yui-fairy',  vw: 28, vh: 20 },
+      { id: 'scout',     name: 'SCOUT',     kind: 'TOT',       hex: '#8B74FF', rgb: [139,116,255], ang:  0.18, yOff:  0.02, pref: 9, sym: '#fig-rocket', vw: 24, vh: 24 },
+      { id: 'archivist', name: 'ARCHIVIST', kind: 'BOT',       hex: '#8FE3B0', rgb: [143,227,176], ang:  2.22, yOff:  0.50, pref: 10, sym: '#fig-book',  vw: 24, vh: 24 },
+      { id: 'cortex',    name: 'CORTEX',    kind: 'BOT',       hex: '#FF7A90', rgb: [255,122,144], ang:  2.74, yOff:  0.22, pref: 8, sym: '#fig-brain',  vw: 24, vh: 24 },
+      { id: 'gardener',  name: 'GARDENER',  kind: 'BOT',       hex: '#F7D154', rgb: [247,209,84],  ang: -2.86, yOff: -0.18, pref: 0, sym: '#fig-sprout', vw: 24, vh: 24 }
+    ];
+
+    var yaw = 0.28, pitch = 0.14, vyaw = 0, vpitch = 0;
+    var zoom = 1.0, targetZoom = 1.0;
+    var selectedNodeId = -1;
+    var autoSpin = !reduced, dragging = false, lx = 0, ly = 0;
+
+    function focusNode(node) {
+      selectedNodeId = node.id;
+      autoSpin = false;
+      if (btnSpin) btnSpin.textContent = 'Spin: Off';
+      // Gently orient sphere toward the selected note and zoom in smoothly
+      yaw = Math.atan2(node.x, Math.max(40, Math.abs(node.z) + 120)) * -0.8;
+      pitch = clamp(-node.y / (WORLD_R * 1.6), -0.65, 0.65);
+      targetZoom = Math.max(targetZoom, 2.05);
+      if (insEl) {
+        insCl.textContent = clusterDefs[node.cluster].name.split(' ·')[0] + ' // MARKDOWN NOTE';
+        insTi.textContent = node.label;
+        insBo.textContent = noteCopy[node.label] || 'Linked Markdown note inside the Fluctlight knowledge sphere.';
+        var sibs = nodes.filter(function (n) { return n.label && n.id !== node.id; }).slice(0, 3);
+        insLi.innerHTML = sibs.map(function (sb) {
+          return '<button type="button" class="fl-ins-link" data-nid="' + sb.id + '">[[ ' + sb.label + ' ]]</button>';
+        }).join('');
+        Array.prototype.slice.call(insLi.querySelectorAll('.fl-ins-link')).forEach(function (b) {
+          b.addEventListener('click', function () {
+            var nid = parseInt(b.getAttribute('data-nid'), 10);
+            if (nodes[nid]) focusNode(nodes[nid]);
+          });
+        });
+        insEl.classList.add('is-open');
+      }
+      if (reduced) { zoom = targetZoom; drawFluctFrame(0); }
+    }
+
+    if (insClose) {
+      insClose.addEventListener('click', function () {
+        insEl.classList.remove('is-open');
+        selectedNodeId = -1;
+      });
+    }
+
+    var clusterEls = clusterDefs.map(function (cl, idx) {
+      var el = document.createElement('button');
+      el.type = 'button'; el.className = 'fl-cluster'; el.textContent = cl.name;
+      el.addEventListener('click', function () {
+        var firstHub = nodes.find(function (n) { return n.cluster === idx && n.label; });
+        if (firstHub) focusNode(firstHub);
+      });
+      overlay.appendChild(el); return el;
+    });
+
+    var hubNodes = nodes.filter(function (n) { return !!n.label; });
+    var noteEls = hubNodes.map(function (n) {
+      var el = document.createElement('button');
+      el.type = 'button'; el.className = 'fl-note'; el.textContent = n.label;
+      el.addEventListener('click', function () { focusNode(n); });
+      overlay.appendChild(el); return { el: el, node: n };
+    });
+
+    var beams = [], feedLog = [];
+    function renderFeed() {
+      if (!feedEl) return;
+      feedEl.innerHTML = feedLog.slice(0, 6).map(function (it) {
+        return '<div class="fl-feed-row"><span style="color:' + it.hex + ';font-weight:600">' + it.agent + '</span><span class="fl-op' + (it.op === 'WRITE' ? ' is-write' : '') + '">' + it.op + '</span><span style="color:rgba(240,244,255,.88);overflow:hidden;text-overflow:ellipsis">' + it.note + '</span></div>';
+      }).join('');
+    }
+    function fireBeam(agIdx, nowMs) {
+      var ag = agents[agIdx];
+      var pool = nodes.filter(function (n) { return n.label && (rnd() < 0.72 ? n.cluster === ag.pref : true); });
+      var target = pool.length ? pool[Math.floor(rnd() * pool.length)] : nodes[Math.floor(rnd() * nodes.length)];
+      var op = rnd() < 0.30 ? 'WRITE' : 'READ';
+      beams.push({ agIdx: agIdx, node: target, op: op, start: nowMs, ms: op === 'WRITE' ? 5000 : 4000 });
+      if (beams.length > 16) beams.shift();
+      feedLog.unshift({ agent: ag.name, hex: ag.hex, op: op, note: target.label || clusterDefs[target.cluster].name.split(' ·')[0] });
+      if (feedLog.length > 8) feedLog.pop();
+      renderFeed();
+    }
+
+    var stationEls = agents.map(function (ag, idx) {
+      var btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'fl-station'; btn.style.setProperty('--c', ag.hex);
+      btn.innerHTML = '<span class="fl-orb"><svg width="' + ag.vw + '" height="' + ag.vh + '"><use href="' + ag.sym + '"/></svg></span><span class="fl-sname">' + ag.name + '</span><span class="fl-skind">' + ag.kind + '</span>';
+      btn.addEventListener('click', function () { fireBeam(idx, performance.now()); fireBeam(idx, performance.now()); });
+      overlay.appendChild(btn);
+      return btn;
+    });
+
+    [0, 1, 2, 3, 4, 0, 4, 1].forEach(function (ai, k) { fireBeam(ai, -1100 - k * 240); });
+
+    wrap.addEventListener('pointerdown', function (e) {
+      if (e.target.closest('button') || e.target.closest('.fl-inspector')) return;
+      dragging = true; lx = e.clientX; ly = e.clientY; vyaw = 0; vpitch = 0;
+      wrap.classList.add('is-dragging'); wrap.setPointerCapture && wrap.setPointerCapture(e.pointerId);
+    });
+    wrap.addEventListener('pointermove', function (e) {
+      if (!dragging) return;
+      var dx = e.clientX - lx, dy = e.clientY - ly; lx = e.clientX; ly = e.clientY;
+      yaw += dx * 0.008; pitch = clamp(pitch + dy * 0.007, -1.1, 1.1);
+      vyaw = dx * 0.004; vpitch = dy * 0.003;
+    });
+    function stopDrag() { dragging = false; wrap.classList.remove('is-dragging'); }
+    wrap.addEventListener('pointerup', stopDrag); wrap.addEventListener('pointercancel', stopDrag);
+    wrap.addEventListener('dblclick', function (e) {
+      if (e.target.closest('button') || e.target.closest('.fl-inspector')) return;
+      targetZoom = targetZoom < 1.9 ? 2.15 : 1.0;
+      if (reduced) { zoom = targetZoom; drawFluctFrame(0); }
+    });
+    wrap.addEventListener('wheel', function (e) {
+      // Pinch / Ctrl+wheel zooms smoothly without hijacking normal page scroll
+      if (e.ctrlKey || e.metaKey || targetZoom > 1.05) {
+        e.preventDefault();
+        targetZoom = clamp(targetZoom - e.deltaY * 0.0022, 0.78, 3.0);
+        if (reduced) { zoom = targetZoom; drawFluctFrame(0); }
+      }
+    }, { passive: false });
+
+    if (btnZIn) btnZIn.addEventListener('click', function () { targetZoom = clamp(targetZoom + 0.45, 0.78, 3.0); if (reduced) { zoom = targetZoom; drawFluctFrame(0); } });
+    if (btnZOut) btnZOut.addEventListener('click', function () { targetZoom = clamp(targetZoom - 0.45, 0.78, 3.0); if (reduced) { zoom = targetZoom; drawFluctFrame(0); } });
+    if (btnSpin) { btnSpin.textContent = autoSpin ? 'Spin: On' : 'Spin: Off'; btnSpin.addEventListener('click', function () { autoSpin = !autoSpin; btnSpin.textContent = autoSpin ? 'Spin: On' : 'Spin: Off'; }); }
+    if (btnReset) {
+      btnReset.addEventListener('click', function () {
+        yaw = 0.28; pitch = 0.14; vyaw = 0; vpitch = 0; targetZoom = 1.0; selectedNodeId = -1;
+        if (insEl) insEl.classList.remove('is-open');
+        if (reduced) { zoom = 1.0; drawFluctFrame(0); }
+      });
+    }
+    Array.prototype.slice.call(document.querySelectorAll('.fl-agent-btn')).forEach(function (b) {
+      b.addEventListener('click', function () { var idx = parseInt(b.getAttribute('data-ag'), 10); fireBeam(idx, performance.now()); fireBeam(idx, performance.now()); });
+    });
+
+    var bgLayer = new Shapes(true), edgeLayer = new Shapes(true), nodeLayer = new Shapes(true), beamLayer = new Shapes(true);
+
+    function arc3(a, b, t, lift) {
+      var mid = [(a[0]+b[0])*0.5, (a[1]+b[1])*0.5, (a[2]+b[2])*0.5];
+      var len = Math.hypot(b[0]-a[0], b[1]-a[1], b[2]-a[2]);
+      var out = Math.hypot(mid[0], mid[1], mid[2]);
+      var sure = clamp(out / (len * 0.2 + 1e-6), 0, 1);
+      var w0 = (out ? (mid[0]/out)*sure : 0), w1 = (out ? (mid[1]/out)*sure : 0) + (1 - sure), w2 = (out ? (mid[2]/out)*sure : 0);
+      var c0 = mid[0] + w0*len*lift, c1 = mid[1] + w1*len*lift, c2 = mid[2] + w2*len*lift, u = 1 - t;
+      return [u*u*a[0] + 2*u*t*c0 + t*t*b[0], u*u*a[1] + 2*u*t*c1 + t*t*b[1], u*u*a[2] + 2*u*t*c2 + t*t*b[2]];
+    }
+
+    function drawFluctFrame(nowMs) {
+      zoom += (targetZoom - zoom) * 0.14;
+      if (zoomValEl) zoomValEl.textContent = zoom.toFixed(1) + '×';
+
+      bgLayer.clear(); edgeLayer.clear(); nodeLayer.clear(); beamLayer.clear();
+      var cx = W * 0.49, cy = H * 0.51, dist = 900;
+      var baseScale = Math.min(W * 0.66, H * 0.76) / (WORLD_R * 2) * dist;
+      var scale = baseScale * zoom;
+      var cyaw = Math.cos(yaw), syaw = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+
+      function proj(pt) {
+        var x1 = pt[0]*cyaw - pt[2]*syaw, z1 = pt[0]*syaw + pt[2]*cyaw;
+        var y2 = pt[1]*cp - z1*sp, z2 = pt[1]*sp + z1*cp;
+        var s = scale / (dist - z2);
+        return { x: cx + x1*s, y: cy + y2*s, z: z2, s: s };
+      }
+
+      var middle = proj([0, 0, 0]), wide = (WORLD_R * scale) / dist;
+      var baseWide = (WORLD_R * baseScale) / dist;
+
+      bgLayer.dot(middle, [78, 114, 218], 0.17, wide * 1.16, 3);
+      bgLayer.dot(middle, [132, 168, 248], 0.09, wide * 0.68, 3);
+      bgLayer.dot(middle, [110, 150, 248], 0.16, wide * 1.07, 4);
+
+      for (var ri = 0; ri < rings.length; ri++) {
+        var rg = rings[ri], last = proj(rg.points[0]);
+        for (var k = 1; k < rg.points.length; k++) {
+          var p = proj(rg.points[k]);
+          var front = clamp(0.5 + (p.z - middle.z) / (2.2 * WORLD_R), 0, 1);
+          var al = rg.strength * (0.05 + 0.17 * front * front);
+          if (!rg.dashed || k % 6 < 3) bgLayer.line(last, p, ICE, al, al, 1, 0);
+          if (rg.dashed && k % 18 === 0) bgLayer.dot(p, PALE, al * 3, 1.4, 0);
+          last = p;
+        }
+      }
+
+      var tSec = reduced ? 0 : nowMs * 0.001;
+      for (var m = 0; m < motes.length; m++) {
+        var mt = motes[m], a = tSec * 0.09 * mt.speed + mt.turn;
+        var mp = proj([mt.x + Math.sin(a)*18, mt.y + Math.cos(a*0.8)*14, mt.z + Math.sin(a*0.6)*20]);
+        if (mp.x < -10 || mp.x > W + 10 || mp.y < -10 || mp.y > H + 10) continue;
+        var tw = reduced ? 1 : 0.75 + 0.25 * Math.sin(tSec * 1.3 * mt.speed + mt.turn * 3);
+        bgLayer.dot(mp, mt.tint, mt.glow * tw, mt.size, 0);
+      }
+
+      var pNodes = new Array(nodes.length);
+      for (var i = 0; i < nodes.length; i++) pNodes[i] = proj([nodes[i].x, nodes[i].y, nodes[i].z]);
+
+      for (var e = 0; e < edges.length; e++) {
+        var ea = pNodes[edges[e][0]], eb = pNodes[edges[e][1]];
+        var dep = clamp((ea.z + eb.z) / (4 * WORLD_R) + 0.56, 0.18, 1);
+        var eCol = (e % 3 === 0) ? [178, 166, 255] : ICE;
+        edgeLayer.line(ea, eb, eCol, edges[e][2] * dep, edges[e][2] * dep, 0.9, 0);
+      }
+
+      var zBoost = 1 + (zoom - 1) * 0.22;
+      for (var i2 = 0; i2 < nodes.length; i2++) {
+        var n2 = nodes[i2], p2 = pNodes[i2];
+        var depth = clamp((p2.z + WORLD_R) / (2 * WORLD_R), 0.22, 1);
+        var isSel = n2.id === selectedNodeId;
+        var rad = (n2.hub ? 3.8 : 1.75) * (0.68 + 0.46 * depth) * zBoost;
+        if (n2.hub || isSel) {
+          nodeLayer.dot(p2, isSel ? [56,213,234] : n2.color, (isSel ? 0.45 : 0.26) * depth, rad * 4.4, 3);
+          nodeLayer.dot(p2, isSel ? [56,213,234] : n2.color, 0.56 * depth, rad * 2.0, 1);
+          nodeLayer.dot(p2, WHITE, 0.94 * depth, rad * 0.92, 0);
+          if (isSel) nodeLayer.dot(p2, [56,213,234], 0.9, rad * 3.4, 2);
+        } else {
+          nodeLayer.dot(p2, n2.color, 0.13 * depth, rad * 3.1, 3);
+          nodeLayer.dot(p2, n2.color, 0.36 * depth, rad * 1.55, 1);
+          nodeLayer.dot(p2, PEARL, 0.80 * depth, rad * 0.78, 0);
+        }
+      }
+
+      var rx = Math.min(W * 0.42, baseWide * 1.48), ry = baseWide * 0.96, stWorld = [], stBoxes = [];
+      for (var ai = 0; ai < agents.length; ai++) {
+        var ag = agents[ai];
+        var sx = cx + Math.cos(ag.ang) * rx;
+        var sy = cy + Math.sin(ag.ang) * ry * 0.72 + ag.yOff * baseWide * 0.26;
+        if (sx > W - 265 && sy > H - 224) sy = H - 224;
+        stationEls[ai].style.transform = 'translate(' + Math.round(sx - 24) + 'px,' + Math.round(sy - 21) + 'px)';
+        stBoxes.push({ x1: sx - 38, y1: sy - 26, x2: sx + 38, y2: sy + 48 });
+        var wx = (sx - cx) * dist / scale, wy = (sy - cy) * dist / scale;
+        stWorld.push([wx * cyaw, wy * cp, -wx * syaw - wy * sp]);
+      }
+
+      for (var bi = beams.length - 1; bi >= 0; bi--) {
+        var bm = beams[bi], age = Math.max(0, nowMs - bm.start);
+        if (age > bm.ms && nowMs > 0) { beams.splice(bi, 1); continue; }
+        var grow = 1 - Math.pow(1 - clamp(age / 700, 0, 1), 3);
+        var fade = nowMs <= 0 ? 0.94 : clamp((bm.ms - age) / 1100, 0, 1) * clamp(age / 160, 0, 1);
+        var ag3 = agents[bm.agIdx], aPt = stWorld[bm.agIdx], bPt = [bm.node.x, bm.node.y, bm.node.z];
+        var isW = bm.op === 'WRITE';
+        var layers = isW ? [[26, 0.22, 0], [9.5, 0.56, 0.12], [2.8, 1.0, 0.65]] : [[16, 0.16, 0], [6.0, 0.44, 0.10], [1.9, 0.88, 0.50]];
+        var steps = 28, pts = [];
+        for (var st = 0; st <= steps; st++) pts.push(proj(arc3(aPt, bPt, (st / steps) * grow, 0.28)));
+        for (var ll = 0; ll < layers.length; ll++) {
+          var L = layers[ll], tc = L[2] ? mixRgb(ag3.rgb, WHITE, L[2]) : ag3.rgb;
+          for (var s2 = 1; s2 < pts.length; s2++) {
+            var k0 = lerp(0.32, 1, (s2 - 1) / steps), k1 = lerp(0.32, 1, s2 / steps);
+            beamLayer.line(pts[s2 - 1], pts[s2], tc, fade * L[1] * k0, fade * L[1] * k1, L[0], 1);
+          }
+        }
+        var pulse = ((nowMs <= 0 ? 480 : age) / (isW ? 1000 : 1500)) % 1, cnt = isW ? 2 : 4;
+        for (var spk = 0; spk < cnt; spk++) {
+          var tP = (pulse + spk / cnt) % 1;
+          if (tP < grow) {
+            var spPt = proj(arc3(aPt, bPt, tP, 0.28));
+            beamLayer.dot(spPt, ag3.rgb, fade * 0.48, 9, 3);
+            beamLayer.dot(spPt, WHITE, fade, 2.3, 0);
+          }
+        }
+        var targetP = pNodes[bm.node.id];
+        beamLayer.dot(targetP, ag3.rgb, fade * 0.52, 19, 3);
+        beamLayer.dot(targetP, ag3.rgb, fade * 0.45, 9.5, 2);
+        beamLayer.dot(targetP, WHITE, fade, 4.0, 0);
+      }
+
+      /* Collision-free HUD + agent + inspector + semantic zoom labels */
+      var placed = [
+        { x1: 0, y1: 0, x2: W, y2: 56 },
+        { x1: 0, y1: H - 58, x2: 290, y2: H },
+        { x1: W - 260, y1: H - 178, x2: W, y2: H }
+      ].concat(stBoxes);
+      if (insEl && insEl.classList.contains('is-open')) placed.push({ x1: 8, y1: 54, x2: 270, y2: 256 });
+
+      function fits(x, y, bw, bh) {
+        var pad = 5;
+        var rx1 = x - pad, ry1 = y - pad, rx2 = x + bw + pad, ry2 = y + bh + pad;
+        if (rx1 < 10 || ry1 < 10 || rx2 > W - 10 || ry2 > H - 10) return false;
+        for (var q = 0; q < placed.length; q++) {
+          var b = placed[q];
+          if (!(rx2 < b.x1 || rx1 > b.x2 || ry2 < b.y1 || ry1 > b.y2)) return false;
+        }
+        placed.push({ x1: rx1, y1: ry1, x2: rx2, y2: ry2 });
+        return true;
+      }
+
+      // As you zoom in (> 1.4x), individual Markdown notes take visual priority so you can read & click them!
+      if (zoom < 1.55) {
+        var cOrder = clusterDefs.map(function (cl, idx) {
+          var p = proj([cl.pos[0]*WORLD_R*0.94, cl.pos[1]*WORLD_R*0.94, cl.pos[2]*WORLD_R*0.94]);
+          return { idx: idx, p: p, w: cl.name.length * 6.4 + 16 };
+        }).sort(function (a, b) { return b.p.z - a.p.z; });
+        for (var c3 = 0; c3 < cOrder.length; c3++) {
+          var co = cOrder[c3], lx2 = Math.round(co.p.x - co.w*0.5), ly2 = Math.round(co.p.y - 9);
+          if (co.p.z > -WORLD_R*0.2 && fits(lx2, ly2, co.w, 18)) {
+            clusterEls[co.idx].style.opacity = clamp((co.p.z + WORLD_R*0.6)/(WORLD_R*1.1), 0.58, 0.96).toFixed(2);
+            clusterEls[co.idx].style.pointerEvents = 'auto';
+            clusterEls[co.idx].style.transform = 'translate(' + lx2 + 'px,' + ly2 + 'px)';
+          } else {
+            clusterEls[co.idx].style.opacity = '0'; clusterEls[co.idx].style.pointerEvents = 'none';
+          }
+        }
+      } else {
+        clusterEls.forEach(function (el) { el.style.opacity = '0'; el.style.pointerEvents = 'none'; });
+      }
+
+      var zThreshold = zoom > 1.35 ? -WORLD_R * 0.4 : WORLD_R * 0.14;
+      var nOrder = noteEls.map(function (ne, idx) {
+        var p = pNodes[ne.node.id];
+        return { idx: idx, p: p, w: ne.node.label.length * 5.8 + 14 };
+      }).sort(function (a, b) { return b.p.z - a.p.z; });
+
+      for (var nl = 0; nl < nOrder.length; nl++) {
+        var no = nOrder[nl], nx = Math.round(no.p.x + 8), ny = Math.round(no.p.y - 8);
+        var neObj = noteEls[no.idx];
+        neObj.el.classList.toggle('is-selected', neObj.node.id === selectedNodeId);
+        if (no.p.z > zThreshold && fits(nx, ny, no.w, 17)) {
+          neObj.el.style.opacity = '0.94';
+          neObj.el.style.pointerEvents = 'auto';
+          neObj.el.style.transform = 'translate(' + nx + 'px,' + ny + 'px)';
+        } else {
+          neObj.el.style.opacity = '0'; neObj.el.style.pointerEvents = 'none';
+        }
+      }
+
+      renderLayers([bgLayer, edgeLayer, nodeLayer, beamLayer]);
+    }
+
+    drawFluctFrame(0);
+    if (!reduced) {
+      var lastFire = 0;
+      function animGL(ts) {
+        if (!dragging) {
+          if (autoSpin) yaw += 0.0026;
+          yaw += vyaw; pitch = clamp(pitch + vpitch, -1.1, 1.1);
+          vyaw *= 0.92; vpitch *= 0.92;
+        }
+        if (ts - lastFire > 1100) { lastFire = ts; fireBeam(Math.floor(rnd() * agents.length), ts); }
+        drawFluctFrame(ts);
+        requestAnimationFrame(animGL);
+      }
+      requestAnimationFrame(animGL);
+    }
+  })();
+
+  /* =========================================================================
+     5. CONFIGURABLE SECURITY — ANIMATED PERMISSION CLASS DROPDOWN & PRESETS
+     ========================================================================= */
+  (function initSecurityDropdowns() {
+    var classes = {
+      autonomous: { label: 'AUTONOMOUS', color: '#38d5ea', desc: 'Runs immediately with zero interruption.' },
+      undoable:   { label: 'UNDOABLE',   color: '#a78bfa', desc: 'Runs automatically with full audit & 1-click rollback.' },
+      notify:     { label: 'NOTIFY + RUN', color: '#6ee7b7', desc: 'Executes smoothly and pings your active surface.' },
+      confirm:    { label: 'HUMAN GATE', color: '#f472b6', desc: 'Holds until you approve from any surface.' }
+    };
+    var classKeys = ['autonomous', 'undoable', 'notify', 'confirm'];
+    var wraps = Array.prototype.slice.call(document.querySelectorAll('.perm-wrap'));
+    var presets = Array.prototype.slice.call(document.querySelectorAll('.sec-preset'));
+    var noteEl = document.getElementById('sec-live-note');
+    var demoDrop = document.getElementById('sec-demo-drop');
+    var userInteracted = false;
+
+    function applyClass(wrap, key) {
+      var c = classes[key]; if (!c) return;
+      wrap.setAttribute('data-class', key);
+      var btn = wrap.querySelector('.perm-btn');
+      btn.style.setProperty('--pc', c.color);
+      btn.querySelector('.perm-label').textContent = c.label;
+      Array.prototype.slice.call(wrap.querySelectorAll('.perm-opt')).forEach(function (o) {
+        o.classList.toggle('is-hi', o.getAttribute('data-k') === key);
+      });
+    }
+
+    wraps.forEach(function (w) {
+      var menu = w.querySelector('.perm-menu');
+      var btn = w.querySelector('.perm-btn');
+      menu.innerHTML = classKeys.map(function (k) {
+        var c = classes[k];
+        return '<button type="button" class="perm-opt" data-k="' + k + '" style="--oc:' + c.color + '"><b>' + c.label + '</b><span>' + c.desc + '</span></button>';
+      }).join('');
+      applyClass(w, w.getAttribute('data-class') || 'autonomous');
+
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation(); userInteracted = true;
+        var wasOpen = w.classList.contains('is-open');
+        wraps.forEach(function (x) { x.classList.remove('is-open'); });
+        if (!wasOpen) w.classList.add('is-open');
+      });
+
+      Array.prototype.slice.call(menu.querySelectorAll('.perm-opt')).forEach(function (opt) {
+        opt.addEventListener('click', function (e) {
+          e.stopPropagation(); userInteracted = true;
+          var k = opt.getAttribute('data-k');
+          applyClass(w, k);
+          w.classList.remove('is-open');
+          if (noteEl) noteEl.textContent = 'UPDATED TO ' + classes[k].label + ' — ' + classes[k].desc.toUpperCase();
+        });
+      });
+    });
+
+    document.addEventListener('click', function () {
+      wraps.forEach(function (x) { x.classList.remove('is-open'); });
+    });
+
+    var presetMap = {
+      auto:     ['autonomous', 'autonomous', 'autonomous', 'notify'],
+      balanced: ['autonomous', 'undoable',   'notify',     'confirm'],
+      strict:   ['notify',     'undoable',   'confirm',    'confirm']
+    };
+    presets.forEach(function (pb) {
+      pb.addEventListener('click', function () {
+        userInteracted = true;
+        var pKey = pb.getAttribute('data-preset');
+        presets.forEach(function (x) { x.classList.toggle('is-on', x === pb); });
+        (presetMap[pKey] || presetMap.balanced).forEach(function (ck, idx) {
+          if (wraps[idx]) applyClass(wraps[idx], ck);
+        });
+        wraps.forEach(function (x) { x.classList.remove('is-open'); });
+        if (noteEl) noteEl.textContent = 'PRESET APPLIED: ' + pb.textContent.toUpperCase() + ' — EVERY TOOL REMAINS INDIVIDUALLY TUNABLE';
+      });
+    });
+
+    // Gentle showcase animation on the 4th dropdown until user interacts
+    if (!reduced && demoDrop) {
+      var cycle = ['confirm', 'notify', 'undoable', 'autonomous'], ci = 0;
+      setInterval(function () {
+        if (userInteracted) return;
+        ci = (ci + 1) % cycle.length;
+        demoDrop.classList.add('is-open');
+        applyClass(demoDrop, cycle[ci]);
+        if (noteEl) noteEl.textContent = 'EXECUTOR.MAIL.SEND → ' + classes[cycle[ci]].label + ' // ' + classes[cycle[ci]].desc.toUpperCase();
+      }, 2400);
+    }
+  })();
+
+  /* =========================================================================
+     6. LED DOT-MATRIX ARRAY + YUI STATUS CYCLE
+     ========================================================================= */
+  var ledCanvases = Array.prototype.slice.call(document.querySelectorAll('canvas[data-led]'));
+  function paintLed(c, tick) {
+    var mode = c.getAttribute('data-led'), color = c.getAttribute('data-color') || '#38d5ea';
+    c.width = 21; c.height = 21;
+    var ctx = c.getContext('2d'); ctx.clearRect(0, 0, 21, 21);
+    for (var y = 0; y < 7; y++) {
+      for (var x = 0; x < 7; x++) {
+        var dx = x - 3, dy = y - 3, dist = Math.hypot(dx, dy), on = false;
+        if (mode === 'pulse') on = (Math.abs(dx) + Math.abs(dy) === (tick % 4)) || (dx === 0 && dy === 0);
+        else if (mode === 'voice') on = Math.abs(dy) <= (1 + ((x * 2 + tick) % 3)) && (x % 2 === 1 || Math.abs(dx) <= 1);
+        else if (mode === 'think') {
+          var ang = Math.atan2(dy, dx) + Math.PI, target = ((tick % 8) / 8) * Math.PI * 2;
+          on = dist > 1.7 && dist < 3.1 && Math.abs(((ang - target + Math.PI * 3) % (Math.PI * 2)) - Math.PI) < 1.1;
+        } else if (mode === 'search') on = ((x + y + tick) % 5 === 0) || (Math.abs(dx) <= 1 && Math.abs(dy) <= 1 && (x === 3 || y === 3));
+        else if (mode === 'build') on = y >= (6 - ((x + tick) % 4)) && x >= 1 && x <= 5;
+        ctx.fillStyle = on ? color : 'rgba(255,255,255,0.14)'; ctx.fillRect(x * 3, y * 3, 2, 2);
+      }
+    }
+  }
+  ledCanvases.forEach(function (c) { paintLed(c, 2); });
+  if (!reduced) {
+    var lf = 0, lt = 0, yStates = ['YUI · LISTENING ..', 'YUI · THINKING ..', 'YUI · SPEAKING ..'];
+    var yEl = document.getElementById('yui-cycle');
+    function ledLoop(ts) {
+      if (ts - lt > 240) {
+        lf++; lt = ts; ledCanvases.forEach(function (c) { paintLed(c, lf); });
+        if (lf % 14 === 0 && yEl) yEl.textContent = yStates[(lf / 14) % yStates.length];
+      }
+      requestAnimationFrame(ledLoop);
+    }
+    requestAnimationFrame(ledLoop);
+  }
+
+  var beats = Array.prototype.slice.call(document.querySelectorAll('.reel-beat'));
+
+  /* =========================================================================
+     7. HERO PRODUCT FILM — POSTER OVERLAY, CHAPTER SEEKING, EXACT TIMESTAMPS
+     ========================================================================= */
+  (function initHeroFilm() {
+    var frame = document.getElementById('hero-reel');
+    var video = document.getElementById('hero-film');
+    var playBtn = document.getElementById('reel-play');
+    var durEl = document.getElementById('reel-duration');
+    var reelCap = document.getElementById('reel-cap');
+    if (!frame || !video || !playBtn) return;
+
+    function fmt(sec) {
+      if (!isFinite(sec) || sec < 0) sec = 0;
+      var m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+      return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+    }
+
+    function playAt(sec) {
+      frame.classList.add('is-playing');
+      video.controls = true;
+      video.setAttribute('controls', 'controls');
+      var go = function () {
+        try { video.currentTime = sec; } catch (e) {}
+        var pr = video.play();
+        if (pr && pr.catch) pr.catch(function () {});
+      };
+      if (video.readyState >= 1) go();
+      else video.addEventListener('loadedmetadata', go, { once: true });
+    }
+
+    playBtn.addEventListener('click', function () { playAt(0); });
+
+    function markBeat(idx) {
+      beats.forEach(function (b, i) {
+        b.classList.toggle('is-on', i === idx);
+        b.setAttribute('aria-current', i === idx ? 'true' : 'false');
+      });
+      if (reelCap && beats[idx]) reelCap.innerHTML = beats[idx].getAttribute('data-cap');
+    }
+
+    beats.forEach(function (b, idx) {
+      b.addEventListener('click', function () {
+        var seek = parseFloat(b.getAttribute('data-seek')) || 0;
+        playAt(seek);
+        markBeat(idx);
+      });
+    });
+
+    video.addEventListener('loadedmetadata', function () {
+      if (durEl) durEl.textContent = fmt(video.duration);
+    });
+    if (video.readyState >= 1 && durEl) durEl.textContent = fmt(video.duration);
+
+    video.addEventListener('timeupdate', function () {
+      if (!frame.classList.contains('is-playing')) return;
+      var t = video.currentTime, idx = 0;
+      for (var i = 0; i < beats.length; i++) {
+        var s = parseFloat(beats[i].getAttribute('data-seek')) || 0;
+        if (t + 0.18 >= s) idx = i;
+      }
+      markBeat(idx);
+    });
+
+    video.addEventListener('ended', function () {
+      frame.classList.remove('is-playing');
+      video.removeAttribute('controls');
+      video.controls = false;
+      try { video.currentTime = 0; } catch (e) {}
+      markBeat(0);
+    });
+
+    // Optional exact-timestamp sync: assets/film-chapters.json, when present,
+    // upgrades the baked-in fallback seconds and the total duration readout.
+    function syncChapterData(data) {
+      var list = Array.isArray(data) ? data : (data && Array.isArray(data.chapters) ? data.chapters : null);
+      if (!list || !list.length) return;
+      list.forEach(function (ch, i) {
+        var b = (ch.key && document.querySelector('.reel-beat[data-chapter="' + ch.key + '"]')) || beats[i];
+        if (!b) return;
+        var start = parseFloat(ch.start);
+        if (isFinite(start)) {
+          b.setAttribute('data-seek', String(start));
+          var label = b.querySelector('b');
+          if (label) label.textContent = fmt(start);
+        }
+        if (ch.caption) {
+          b.setAttribute('data-cap', fmt(isFinite(start) ? start : 0) + ' — ' + ch.caption);
+        }
+      });
+      if (durEl && data && !Array.isArray(data) && isFinite(parseFloat(data.duration))) {
+        durEl.textContent = fmt(parseFloat(data.duration));
+      }
+      markBeat(0);
+    }
+
+    if (typeof fetch === 'function') {
+      fetch('assets/film-chapters.json', { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(syncChapterData)
+        .catch(function () {});
+    }
+
+    markBeat(0);
+  })();
+})();
+</script>
+</body>
+</html>
