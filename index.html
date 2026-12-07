@@ -67,6 +67,24 @@ html, body { margin: 0; padding: 0; }
   --f-mono: 'JetBrains Mono', ui-monospace, monospace;
 }
 
+/* Themed scrollbars: Firefox first, then Chromium/Safari. */
+html, body, * {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(56, 213, 234, 0.72) #05080f;
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track {
+  background: #05080f;
+  border-left: 1px solid rgba(100, 197, 252, 0.12);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(56, 213, 234, 0.88), rgba(167, 139, 250, 0.72));
+  border: 2px solid #05080f;
+  border-radius: 0;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--cyan); }
+::-webkit-scrollbar-corner { background: #05080f; }
+
 .stage {
   position: relative;
   width: 100%;
@@ -520,14 +538,15 @@ html, body { margin: 0; padding: 0; }
    ========================================================================== */
 
 .fluct-stage {
-  position: relative; width: 100%; margin-top: 22px;
-  border-top: 1px solid rgba(100, 197, 252, 0.26);
-  border-bottom: 1px solid rgba(100, 197, 252, 0.26);
+  position: relative; width: 100%; max-width: 980px;
+  margin: 22px auto 0;
+  border: 1px solid rgba(100, 197, 252, 0.26);
   background: #000000;
   box-shadow: 0 0 80px -22px rgba(56, 213, 234, 0.22);
 }
 .fluct-canvas-wrap {
-  position: relative; width: 100%; height: 540px;
+  position: relative; width: 100%; height: auto;
+  aspect-ratio: 16 / 10;
   cursor: grab; user-select: none; -webkit-user-select: none; touch-action: none;
   background: #000000;
 }
@@ -863,7 +882,8 @@ html, body { margin: 0; padding: 0; }
   .stat-cell:nth-child(1), .stat-cell:nth-child(2) { border-bottom: 1px solid rgba(255, 255, 255, 0.10); }
   .reel-timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .fl-feed { display: none; }
-  .fluct-canvas-wrap { height: 470px; }
+  .fluct-canvas-wrap { height: 470px; aspect-ratio: auto; }
+  .fluct-stage { max-width: 100%; }
   .credits-list { grid-template-columns: 1fr; }
 }
 
