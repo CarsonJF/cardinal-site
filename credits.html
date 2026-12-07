@@ -29,6 +29,24 @@ html, body { margin: 0; padding: 0; }
   --f-mono: 'JetBrains Mono', ui-monospace, monospace;
 }
 
+/* Themed scrollbars: Firefox first, then Chromium/Safari. */
+html, body, * {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(56, 213, 234, 0.72) #05080f;
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track {
+  background: #05080f;
+  border-left: 1px solid rgba(100, 197, 252, 0.12);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(56, 213, 234, 0.88), rgba(167, 139, 250, 0.72));
+  border: 2px solid #05080f;
+  border-radius: 0;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--cyan); }
+::-webkit-scrollbar-corner { background: #05080f; }
+
 body { background: #040712; }
 
 .stage {
@@ -191,6 +209,22 @@ h2 {
 .note p { margin: 0; font-size: 12.5px; color: var(--ink-2); }
 .note strong { color: #ffffff; font-weight: 500; }
 
+/* ---------- tools ---------- */
+.tools-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.tool-group {
+  padding: 14px 15px 15px;
+  background: rgba(4, 8, 22, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+}
+.tool-group h3 {
+  margin: 0 0 9px;
+  font-family: var(--f-mono); font-size: 9px; font-weight: 600;
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--cyan);
+}
+.tool-group ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.tool-group li { font-size: 11.5px; line-height: 1.45; color: var(--ink-3); }
+.tool-group li b { color: #ffffff; font-weight: 500; }
+
 /* ---------- footer ---------- */
 .footer { padding: 56px 0 46px; text-align: center; position: relative; }
 .footer-rings { position: absolute; left: 50%; top: -8px; transform: translateX(-50%); width: 340px; height: 340px; opacity: 0.30; pointer-events: none; }
@@ -207,8 +241,12 @@ h2 {
 }
 .foot-rule::before, .foot-rule::after { content: ""; flex: 1; height: 1px; background: rgba(255, 255, 255, 0.14); }
 
+@media (max-width: 900px) {
+  .tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 760px) {
-  .grid, .grid--two { grid-template-columns: 1fr; }
+  .grid, .grid--two, .tools-grid { grid-template-columns: 1fr; }
   .spine { left: 14px; }
   .wrap { padding: 0 16px 0 28px; }
   .hero { padding: 46px 0 22px; }
@@ -271,6 +309,10 @@ h2 {
           something you can see or touch in Yui, Pixie Harness, Fluctlight, or the Cardinal Core.
         </p>
 
+        <div class="note">
+          <p><strong>Cardinal is not currently planned for public release.</strong> It is a bespoke system built for my own home, and it is not yet up to the standard I would want for a public release. Every tool I used to build it is listed below.</p>
+        </div>
+
         <div class="hero-meta">
           <span class="micro-tag"><b>19</b> SOFTWARE &amp; RUNTIMES</span>
           <span class="micro-tag"><b>10</b> DESIGN STUDIES</span>
@@ -280,6 +322,59 @@ h2 {
       </header>
 
       <main>
+
+        <section class="section" aria-labelledby="built-title">
+          <div class="section-head">
+            <div class="node-mark cyan">00 // BUILT WITH</div>
+            <span class="section-note">THE TOOLKIT</span>
+          </div>
+          <h2 id="built-title">The tools behind the build.</h2>
+          <p class="section-sub">What I actually used to design, build, run and publish Cardinal Systems. The dependencies that make it work are in the next section.</p>
+
+          <div class="tools-grid">
+            <div class="tool-group">
+              <h3>Built with</h3>
+              <ul>
+                <li><b>Python + FastAPI</b> — the Cardinal core and its service APIs.</li>
+                <li><b>Rust + wgpu</b> — Pixie Harness and Yui's native renderer.</li>
+                <li><b>WebGL 2</b> — Fluctlight's live 3D sphere.</li>
+                <li><b>SQLite</b> — memory index, traces and permission state.</li>
+                <li><b>Obsidian</b> — editing the Markdown vault.</li>
+                <li><b>T3 Code</b> — the agent workspace that builds and runs the system.</li>
+              </ul>
+            </div>
+            <div class="tool-group">
+              <h3>AI and agents</h3>
+              <ul>
+                <li><b>Claude</b> — deep coding and infrastructure threads through T3 Code.</li>
+                <li><b>DeepSeek</b> — Yui's everyday brain.</li>
+                <li><b>Model Context Protocol</b> — tools, memory and service access.</li>
+                <li><b>OpenBot avatar renderer</b> — Yui's face and motion.</li>
+                <li><b>T3 Code agents</b> — builds, reviews and capture runs.</li>
+              </ul>
+            </div>
+            <div class="tool-group">
+              <h3>Design and media</h3>
+              <ul>
+                <li><b>Blender 5.2 + Cycles</b> — device turntables and product stills.</li>
+                <li><b>FFmpeg</b> — encoding and muxing the film and device loops.</li>
+                <li><b>Michroma, Inter, JetBrains Mono</b> — the type system.</li>
+                <li><b>The design studies below</b> — dither, particle and interface references.</li>
+              </ul>
+            </div>
+            <div class="tool-group">
+              <h3>Infrastructure</h3>
+              <ul>
+                <li><b>Asuna</b> — the 4-core mini PC it all runs on.</li>
+                <li><b>Docker</b> — the container stack.</li>
+                <li><b>Caddy</b> — private reverse proxy and TLS.</li>
+                <li><b>Home Assistant</b> — the smart-home bridge.</li>
+                <li><b>Syncthing</b> — vault sync across my devices.</li>
+                <li><b>Cloudflare Workers</b> — hosting this page.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
 
         <section class="section" aria-labelledby="software-title">
           <div class="section-head">
