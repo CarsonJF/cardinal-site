@@ -361,7 +361,7 @@ html, body, * {
 
 .everything-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 320px;
+  grid-template-columns: minmax(0, 1fr) 420px;
   gap: 24px;
   align-items: center;
 }
@@ -379,29 +379,43 @@ html, body, * {
 
 .device-stage {
   position: relative;
-  width: 320px; height: 320px;
+  width: 100%; max-width: 420px;
+  aspect-ratio: 1 / 1;
   margin: 0 auto;
   display: grid; place-items: center;
 }
 .device-rings {
   position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;
 }
-.device-aperture {
+.device-media {
   position: relative; z-index: 2;
-  width: 300px; height: 300px;
-  border-radius: 50%;
-  overflow: hidden;
-  -webkit-mask-image: radial-gradient(circle, #000 52%, rgba(0, 0, 0, 0.72) 70%, transparent 95%);
-  mask-image: radial-gradient(circle, #000 52%, rgba(0, 0, 0, 0.72) 70%, transparent 95%);
+  width: 100%; height: 100%;
+  display: grid; place-items: center;
+  overflow: visible;
 }
+#device-3d-video,
+.device-poster {
+  width: 100%; height: 100%;
+  display: block;
+  object-fit: contain;
+  transform: scale(1.55);
+  transform-origin: 50% 50%;
+  pointer-events: none;
+  filter: drop-shadow(0 22px 30px rgba(0, 0, 0, 0.80)) drop-shadow(0 0 18px rgba(255, 255, 255, 0.08));
+}
+.device-poster {
+  position: absolute; inset: 0;
+  display: none;
+}
+.device-poster img {
+  width: 100%; height: 100%; display: block; object-fit: contain;
+}
+.device-poster.is-visible { display: block; }
+#device-3d-video.is-hidden { display: none; }
 .device-stage::before {
   content: ""; position: absolute; inset: 16px; border-radius: 50%;
   box-shadow: 0 0 64px -12px rgba(244, 114, 182, 0.28), 0 0 88px -24px rgba(56, 213, 234, 0.24);
   pointer-events: none; z-index: 1;
-}
-#device-3d-video {
-  width: 100%; height: 100%; display: block;
-  object-fit: cover; object-position: 50% 50%;
 }
 
 /* ==========================================================================
@@ -854,6 +868,11 @@ html, body, * {
 }
 .foot-rule::before, .foot-rule::after { content: ""; flex: 1; height: 1px; background: rgba(255, 255, 255, 0.14); }
 
+@media (max-width: 980px) {
+  .everything-grid { grid-template-columns: 1fr; }
+  .device-stage { margin-top: 18px; }
+}
+
 @media (max-width: 680px) {
   .spine { left: 14px; }
   .in { padding: 0 16px 0 28px; }
@@ -889,6 +908,8 @@ html, body, * {
 
 @media (prefers-reduced-motion: reduce) {
   .spin-cw, .spin-ccw, .yui-bob, .eq i { animation: none !important; }
+  #device-3d-video { display: none !important; }
+  .device-poster { display: block !important; }
 }
 </style>
 </head>
@@ -1106,11 +1127,14 @@ html, body, * {
                   <circle cx="160" cy="160" r="128" stroke="rgba(244,114,182,0.44)" stroke-width="1.1" stroke-dasharray="52 24 18 28"/>
                 </g>
               </svg>
-              <div class="device-aperture">
-                <video id="device-3d-video" role="img" autoplay loop muted playsinline preload="auto" aria-label="Blender Cycles turntable of Yui running on six devices">
-                  <source src="assets/yui-devices-whipspin-web.webm" type="video/webm" />
-                  <source src="assets/yui-devices-whipspin-web.mp4" type="video/mp4" />
+              <div class="device-media">
+                <video id="device-3d-video" role="img" autoplay loop muted playsinline preload="auto" poster="assets/yui-devices-whipspin-alpha-poster.webp" aria-label="Blender Cycles turntable of Yui running on six devices, with transparent background">
+                  <source src="assets/yui-devices-whipspin-alpha.webm" type='video/webm; codecs="vp9"' />
                 </video>
+                <picture id="device-3d-poster" class="device-poster">
+                  <source srcset="assets/yui-devices-whipspin-alpha-poster.webp" type="image/webp" />
+                  <img src="assets/yui-devices-whipspin-alpha-poster.png" alt="Blender Cycles render of Yui running on six devices" />
+                </picture>
               </div>
             </div>
           </div>
@@ -1560,9 +1584,23 @@ html, body, * {
      ========================================================================= */
   (function initCyclesDeviceTurntable() {
     var video = document.getElementById('device-3d-video');
+    var poster = document.getElementById('device-3d-poster');
     var pills = Array.prototype.slice.call(document.querySelectorAll('.dev-pill'));
     var cap = document.getElementById('dev-caption');
     if (!video || !pills.length) return;
+
+    // VP9 alpha is not available in Safari/WebKit. Use the RGBA poster there,
+    // in any browser without VP9, and whenever reduced motion is requested.
+    var ua = navigator.userAgent || '';
+    var webkitOnly = /AppleWebKit/.test(ua) && !/Chrome|Chromium|CriOS|Edg|OPR/.test(ua);
+    var canVp9 = video.canPlayType('video/webm; codecs="vp9"');
+    var posterOnly = webkitOnly || !canVp9;
+
+    function showPoster() {
+      if (poster) poster.classList.add('is-visible');
+      video.classList.add('is-hidden');
+      try { video.pause(); } catch (e) { /* nothing to pause */ }
+    }
 
     var SEGMENT = 2.0;   // 12.0s loop / 6 devices
     var SWEET = 0.65;    // lands mid-drift, never on a cut
@@ -1605,8 +1643,8 @@ html, body, * {
     pills.forEach(function (p) {
       p.addEventListener('click', function () {
         var idx = parseInt(p.getAttribute('data-dev'), 10) || 0;
+        if (posterOnly || reduced) { setActive(idx); return; }
         seekTo(idx);
-        if (reduced) { video.pause(); return; }
         var pr = video.play();
         if (pr && pr.catch) pr.catch(function () {});
       });
@@ -1616,11 +1654,16 @@ html, body, * {
     video.addEventListener('timeupdate', syncFromVideo);
     video.addEventListener('seeked', syncFromVideo);
 
+    if (posterOnly) {
+      showPoster();
+      setActive(0);
+      return;
+    }
+
     if (reduced) {
-      // Honour reduced motion: hold a still frame, keep seeking on click.
-      video.pause();
+      // Honour reduced motion: hold the poster, keep the caption in step.
+      showPoster();
       video.removeAttribute('autoplay');
-      video.addEventListener('loadeddata', function () { seekTo(0); });
       setActive(0);
     } else {
       // Some browsers block programmatic autoplay until metadata arrives.
